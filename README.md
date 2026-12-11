@@ -6,15 +6,15 @@
 
 A medallion data pipeline over NSW open data, with **bus stops as the reference point**.
 
-[![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-111?style=flat-square)](https://noahmeissner.github.io/Advanced_Databases/)
+[![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-111?style=flat-square)](https://noahmeissner.github.io/Suburblens/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![Pylint](https://img.shields.io/github/actions/workflow/status/NoahMeissner/Advanced_Databases/pylint.yml?label=pylint&style=flat-square)](.github/workflows/pylint.yml)
+[![Pylint](https://img.shields.io/github/actions/workflow/status/NoahMeissner/Suburblens/pylint.yml?label=pylint&style=flat-square)](.github/workflows/pylint.yml)
 ![PostgreSQL + PostGIS](https://img.shields.io/badge/PostgreSQL-PostGIS-336791?style=flat-square)
 ![Neo4j](https://img.shields.io/badge/Neo4j-graph-018bff?style=flat-square)
 
-[**Try it live**](https://noahmeissner.github.io/Advanced_Databases/) ·
-[Sample report](https://noahmeissner.github.io/Advanced_Databases/report.html?address=59+ENMORE+ROAD+NEWTOWN+2042) ·
-[Top 10 suburbs](https://noahmeissner.github.io/Advanced_Databases/rankings.html)
+[**Try it live**](https://noahmeissner.github.io/Suburblens/) ·
+[Sample report](https://noahmeissner.github.io/Suburblens/report.html?address=59+ENMORE+ROAD+NEWTOWN+2042) ·
+[Top 10 suburbs](https://noahmeissner.github.io/Suburblens/rankings.html)
 
 <img src="docs/img/report.jpg" alt="An address report: schools, street activity, commute and market on one A4 page" width="860">
 
@@ -49,7 +49,7 @@ Everything is printable as **one A4 page** (the "Download PDF" button is the bro
 
 ### Just look at it (no install)
 
-Open the **[live demo](https://noahmeissner.github.io/Advanced_Databases/)**, or serve the static site yourself:
+Open the **[live demo](https://noahmeissner.github.io/Suburblens/)**, or serve the static site yourself:
 
 ```bash
 cd pages
