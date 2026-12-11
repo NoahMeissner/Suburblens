@@ -259,7 +259,5 @@ medians of past sales, and the numbers say nothing about where a market will go.
 Noah Meißner · Kang Donghyun · Wujie Liang · Ryo Arimura · Taekyun Kim
 
 ## License
-
-## License
 Code: MIT. Data: CC BY 4.0, except property sales data (CC BY-NC-ND 4.0, non-commercial only).
 See [LICENSE](LICENSE) for details.
