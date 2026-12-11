@@ -8,7 +8,6 @@ A medallion data pipeline over NSW open data, with **bus stops as the reference 
 
 [![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-111?style=flat-square)](https://noahmeissner.github.io/Suburblens/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![Pylint](https://img.shields.io/github/actions/workflow/status/NoahMeissner/Suburblens/pylint.yml?label=pylint&style=flat-square)](.github/workflows/pylint.yml)
 ![PostgreSQL + PostGIS](https://img.shields.io/badge/PostgreSQL-PostGIS-336791?style=flat-square)
 ![Neo4j](https://img.shields.io/badge/Neo4j-graph-018bff?style=flat-square)
 
