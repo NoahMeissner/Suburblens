@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Noah
+Copyright (c) 2026 Noah Meißner, Kang Donghyun, Wujie Liang, Ryo Arimura, Taekyun Kim
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,30 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+DATA
+
+The MIT License above applies to the source code only. It does not apply to
+any data in or used by this repository, which keeps the licence of its source:
+
+  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  - Online DA Data API: © State Government of NSW and NSW Department of
+    Planning, Housing and Infrastructure
+  - Timetables Complete GTFS, NSW Roads Traffic Volume Counts: © Transport for NSW
+  - NSW public schools master dataset: © NSW Department of Education
+  - Rental bond data: © NSW Fair Trading
+
+  CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/)
+  - Bulk Property Sales Information: © Crown in right of NSW through the
+    Valuer General
+
+No raw property sales records are included. The files
+pages/csv/hex_market.csv, pages/csv/hex_prices.csv,
+pages/csv/suburb_comparison.csv and pages/csv/suburb_stats.csv contain only
+aggregated statistics derived from them. They may be used for non-commercial
+purposes only. Commercial use of property sales information requires a
+Property Sales Information (PSI) licence from Value NSW.
+
+The data has been cleaned, standardised, geocoded and aggregated by this
+project. None of the publishers endorse this project. See README.md for details.
