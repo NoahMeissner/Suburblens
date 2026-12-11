@@ -146,5 +146,5 @@ in the table. Every quality check's outcome is itself stored, in `silver.dq_run`
 | Stop → LGA is inferred | 22,599 of 23,427 | No boundary polygons on disk; nearest-council heuristic used instead |
 
 ## License
-
-MIT - see [LICENSE](LICENSE).
+Code: MIT. Data: CC BY 4.0, except property sales data (CC BY-NC-ND 4.0, non-commercial only).
+See [LICENSE](LICENSE) for details.
