@@ -1,0 +1,1078 @@
+code,name,level,lat,lon,icsea,enrolment
+1001,Abbotsford Public School,Primary School,-33.8527280,151.1312060,1113,368
+1015,Albion Park Public School,Primary School,-34.5702570,150.7726200,972,516
+1041,Annandale Public School,Primary School,-33.8857820,151.1695990,1145,363
+1042,Annandale North Public School,Primary School,-33.8779050,151.1718350,1148,359
+1045,Appin Public School,Primary School,-34.1984170,150.7876600,989,337
+1048,Arcadia Public School,Primary School,-33.6234870,151.0510310,1065,60
+1061,Artarmon Public School,Primary School,-33.8112490,151.1860010,1167,1063
+1064,Ashbury Public School,Primary School,-33.8988330,151.1194400,1111,356
+1065,Ashfield Public School,Primary School,-33.8897230,151.1282100,1096,474
+1070,Asquith Public School,Primary School,-33.6857290,151.1121770,1102,384
+1073,Auburn North Public School,Primary School,-33.8416690,151.0386180,1015,645
+1075,Auburn West Public School,Primary School,-33.8609310,151.0197640,928,572
+1076,Austinmer Public School,Primary School,-34.3053980,150.9349910,1132,227
+1077,Austral Public School,Primary School,-33.9344870,150.8126380,1032,846
+1085,Colo Vale Public School,Primary School,-34.4012810,150.4761780,952,144
+1104,Seaforth Public School,Primary School,-33.7932620,151.2512350,1165,394
+1106,Balgownie Public School,Primary School,-34.3869840,150.8720760,1076,329
+1121,Banksmeadow Public School,Primary School,-33.9537390,151.2066100,1032,268
+1123,Greenacre Public School,Primary School,-33.9111610,151.0575810,938,611
+1124,Bankstown North Public School,Primary School,-33.9048880,151.0380430,986,382
+1134,Bargo Public School,Primary School,-34.2928890,150.5827400,945,268
+1148,Bass Hill Public School,Primary School,-33.9059020,151.0057790,929,346
+1166,Beecroft Public School,Primary School,-33.7520850,151.0646200,1187,837
+1179,Bellevue Hill Public School,Primary School,-33.8869860,151.2597850,1156,573
+1185,Belmore North Public School,Primary School,-33.9098850,151.0848850,977,252
+1186,Belmore South Public School,Primary School,-33.9257350,151.0919850,1012,230
+1199,Berala Public School,Primary School,-33.8697140,151.0282440,980,656
+1202,Berkeley Public School,Primary School,-34.4802140,150.8564930,926,259
+1205,Berowra Public School,Primary School,-33.6185220,151.1489960,1085,272
+1211,Berry Public School,Primary School,-34.7783170,150.6897060,1067,268
+1215,Beverly Hills Public School,Primary School,-33.9534490,151.0852090,1051,320
+1228,Bilpin Public School,Primary School,-33.4973310,150.5167650,1033,37
+1240,Birchgrove Public School,Primary School,-33.8530090,151.1770450,1132,214
+1255,Blakehurst Public School,Primary School,-33.9829800,151.1157790,1049,256
+1257,Blaxcell Street Public School,Primary School,-33.8580680,151.0061250,957,948
+1258,Blaxland Public School,Primary School,-33.7371030,150.6034890,1068,137
+1287,Bomaderry Public School,Primary School,-34.8473790,150.6082690,908,406
+1292,Bondi Beach Public School,Primary School,-33.8883000,151.2768210,1120,348
+1320,Boronia Park Public School,Primary School,-33.8214140,151.1355580,1145,409
+1321,Bossley Park Public School,Primary School,-33.8585240,150.8830760,934,265
+1323,Botany Public School,Primary School,-33.9431600,151.1946870,1062,232
+1335,Bowral Public School,Primary School,-34.4811780,150.4191910,1090,484
+1358,Brighton-Le-Sands Public School,Primary School,-33.9623570,151.1489290,1064,433
+1360,Bringelly Public School,Primary School,-33.9379100,150.7302660,929,114
+1372,Bronte Public School,Primary School,-33.9006050,151.2620110,1176,257
+1377,Brooklyn Public School,Primary School,-33.5484140,151.2149920,1064,79
+1379,Brookvale Public School,Primary School,-33.7616780,151.2707870,1075,306
+1411,Bulli Public School,Primary School,-34.3269510,150.9127030,1069,318
+1433,Burnside Public School,Primary School,-33.7925800,151.0183160,1124,218
+1445,Burrawang Public School,Primary School,-34.5922220,150.5172500,1076,30
+1455,Burwood Public School,Primary School,-33.8768000,151.0989870,1092,476
+1460,Buxton Public School,Primary School,-34.2469710,150.5448260,949,163
+1472,Cabramatta Public School,Primary School,-33.8958230,150.9426290,950,435
+1481,Cambewarra Public School,Primary School,-34.8215370,150.5560430,1029,216
+1482,Camden Public School,Primary School,-34.0519980,150.6932360,1041,313
+1483,Camdenville Public School,Primary School,-33.9061460,151.1757410,1132,310
+1485,Cammeray Public School,Primary School,-33.8204220,151.2115420,1168,622
+1486,Campbelltown Public School,Primary School,-34.0701090,150.8156340,946,284
+1488,Campsie Public School,Primary School,-33.9118630,151.1048460,1016,515
+1494,Canley Vale Public School,Primary School,-33.8867600,150.9376320,973,752
+1497,Canterbury Public School,Primary School,-33.9087610,151.1223060,1082,346
+1508,Caringbah Public School,Primary School,-34.0534330,151.1229880,1088,394
+1512,Carlton Public School,Primary School,-33.9634960,151.1224600,1041,599
+1513,Carlton South Public School,Primary School,-33.9730450,151.1282870,1064,514
+1529,Castle Hill Public School,Primary School,-33.7278870,151.0046630,1128,970
+1535,Cattai Public School,Primary School,-33.5587620,150.9069040,990,57
+1537,Cawdor Public School,Primary School,-34.1097110,150.6737270,982,76
+1560,Chipping Norton Public School,Primary School,-33.9091080,150.9608500,1018,333
+1566,Clemton Park Public School,Primary School,-33.9297080,151.1084230,1038,500
+1573,Clovelly Public School,Primary School,-33.9074310,151.2602800,1161,513
+1580,Cobbitty Public School,Primary School,-34.0159000,150.6859380,1021,360
+1587,Coledale Public School,Primary School,-34.2895460,150.9473660,1118,135
+1596,Colyton Public School,Primary School,-33.7771990,150.8131600,1007,714
+1604,Comleroy Road Public School,Primary School,-33.5064750,150.6976300,987,144
+1605,Como Public School,Primary School,-34.0018320,151.0691270,1071,103
+1607,Concord Public School,Primary School,-33.8632240,151.1069440,1071,276
+1608,Concord West Public School,Primary School,-33.8396130,151.0873170,1093,414
+1612,Coniston Public School,Primary School,-34.4390230,150.8874350,990,181
+1613,Connells Point Public School,Primary School,-33.9846890,151.1003060,1088,429
+1616,Coogee Public School,Primary School,-33.9208190,151.2498460,1154,361
+1625,Shoalhaven Heads Public School,Primary School,-34.8531670,150.7400880,1021,180
+1661,Corrimal Public School,Primary School,-34.3673710,150.8990220,1013,227
+1668,Cowan Public School,Primary School,-33.5888080,151.1688430,1063,24
+1682,Cronulla Public School,Primary School,-34.0540770,151.1477300,1064,516
+1727,Dapto Public School,Primary School,-34.4946790,150.7767810,1006,790
+1735,Darlington Public School,Primary School,-33.8926380,151.1893900,1030,147
+1744,Dee Why Public School,Primary School,-33.7490250,151.2852090,1028,478
+1760,Doonside Public School,Primary School,-33.7645570,150.8704970,900,258
+1768,Double Bay Public School,Primary School,-33.8748560,151.2408940,1135,237
+1770,Douglas Park Public School,Primary School,-34.1794840,150.7130380,1031,145
+1774,Drummoyne Public School,Primary School,-33.8560730,151.1530350,1137,427
+1799,Dural Public School,Primary School,-33.6860570,151.0263940,1102,350
+1807,Earlwood Public School,Primary School,-33.9289820,151.1223800,1107,600
+1808,Eastern Creek Public School,Primary School,-33.7870130,150.8526240,976,246
+1809,Panania Public School,Primary School,-33.9659720,150.9994600,1057,368
+1813,Ebenezer Public School,Primary School,-33.5309170,150.8767740,995,85
+1841,Emu Plains Public School,Primary School,-33.7556170,150.6577390,993,406
+1844,Enfield Public School,Primary School,-33.8885980,151.0945280,1062,199
+1845,Engadine Public School,Primary School,-34.0633500,151.0124310,1059,411
+1850,Epping Public School,Primary School,-33.7707270,151.0878780,1147,790
+1851,Epping West Public School,Primary School,-33.7727890,151.0680480,1131,994
+1860,Ermington Public School,Primary School,-33.8047490,151.0715740,1117,472
+1890,Excelsior Public School,Primary School,-33.7404440,150.9904080,1150,561
+1895,Fairfield Public School,Primary School,-33.8668470,150.9554090,901,386
+1896,Fairfield West Public School,Primary School,-33.8680370,150.9247620,914,545
+1898,Fairy Meadow Public School,Primary School,-34.3904690,150.8923020,1002,342
+1901,Falls Creek Public School,Primary School,-34.9654390,150.5934030,921,59
+1920,Five Dock Public School,Primary School,-33.8668590,151.1273180,1082,314
+1932,Forest Lodge Public School,Primary School,-33.8821690,151.1815970,1161,307
+1937,Fort Street Public School,Primary School,-33.8604270,151.2048710,1094,284
+1944,Freemans Reach Public School,Primary School,-33.5586970,150.7993090,957,194
+1946,Frenchs Forest Public School,Primary School,-33.7515160,151.2246950,1123,218
+1952,Galston Public School,Primary School,-33.6481970,151.0451700,1042,147
+1971,Gerringong Public School,Primary School,-34.7493840,150.8214990,1091,378
+1988,Girraween Public School,Primary School,-33.7997110,150.9503560,1132,1072
+1990,Gladesville Public School,Primary School,-33.8329770,151.1256990,1129,305
+1992,Windang Public School,Primary School,-34.5314960,150.8659700,988,203
+1994,Glenbrook Public School,Primary School,-33.7656978,150.6177045,1120,338
+2001,Glenfield Public School,Primary School,-33.9710050,150.8965840,1070,470
+2003,Glenhaven Public School,Primary School,-33.7007920,151.0028820,1108,240
+2009,Glenmore Road Public School,Primary School,-33.8813850,151.2302330,1176,263
+2012,Glenorie Public School,Primary School,-33.5994440,151.0080820,1055,283
+2015,Glenquarry Public School,Primary School,-34.5223350,150.4835390,1045,23
+2021,Glossodia Public School,Primary School,-33.5305040,150.7654710,954,184
+2064,Granville Public School,Primary School,-33.8342640,151.0046710,973,590
+2066,Granville South Public School,Primary School,-33.8482890,150.9958830,933,323
+2075,Green Valley Public School,Primary School,-33.9007400,150.8689720,973,365
+2076,Greenwich Public School,Primary School,-33.8258700,151.1832520,1175,367
+2086,Greystanes Public School,Primary School,-33.8280430,150.9411110,1081,540
+2093,Guildford Public School,Primary School,-33.8558210,150.9819830,943,623
+2116,Gymea Bay Public School,Primary School,-34.0469050,151.0828250,1091,763
+2117,Haberfield Public School,Primary School,-33.8794670,151.1340020,1125,542
+2128,Hammondville Public School,Primary School,-33.9472730,150.9545250,1030,445
+2133,Harbord Public School,Primary School,-33.7721640,151.2865310,1137,881
+2149,Heathcote Public School,Primary School,-34.0867040,151.0073210,1056,273
+2153,Helensburgh Public School,Primary School,-34.1842070,150.9883930,1057,460
+2164,Hillside Public School,Primary School,-33.6017840,150.9761510,1041,25
+2166,Hill Top Public School,Primary School,-34.3548260,150.4913960,935,120
+2173,Homebush Public School,Primary School,-33.8673190,151.0852300,1094,368
+2182,Horsley Park Public School,Primary School,-33.8404140,150.8526830,932,84
+2187,Hoxton Park Public School,Primary School,-33.9318810,150.8496260,985,531
+2189,Hunters Hill Public School,Primary School,-33.8351210,151.1512540,1149,228
+2197,Hurstville Public School,Primary School,-33.9646950,151.1107280,1102,1048
+2198,Hurstville South Public School,Primary School,-33.9725160,151.0992520,1077,453
+2199,Huskisson Public School,Primary School,-35.0368210,150.6681040,1004,163
+2206,Ingleburn Public School,Primary School,-34.0003320,150.8666120,985,424
+2218,Jamberoo Public School,Primary School,-34.6446220,150.7730030,1045,131
+2255,Kangaloon Public School,Primary School,-34.5526070,150.5295550,1074,20
+2256,Kangaroo Valley Public School,Primary School,-34.7365200,150.5319960,1073,83
+2270,Kegworth Public School,Primary School,-33.8865140,151.1469300,1117,252
+2271,Keiraville Public School,Primary School,-34.4141140,150.8733640,1103,297
+2274,Kellyville Public School,Primary School,-33.7110520,150.9578870,1136,855
+2283,Kensington Public School,Primary School,-33.9096040,151.2249650,1120,381
+2284,Kenthurst Public School,Primary School,-33.6656030,151.0045750,1040,187
+2285,Kentlyn Public School,Primary School,-34.0731320,150.8585760,990,120
+2293,Kiama Public School,Primary School,-34.6696590,150.8505670,1064,347
+2307,Kingsgrove Public School,Primary School,-33.9478220,151.1015600,1010,268
+2308,Bexley North Public School,Primary School,-33.9408380,151.1203740,1071,340
+2312,Kingswood Public School,Primary School,-33.7658840,150.7265090,1048,499
+2319,Kogarah Public School,Primary School,-33.9620280,151.1366180,1087,456
+2340,Kurmond Public School,Primary School,-33.5497150,150.6923090,982,125
+2341,Kurnell Public School,Primary School,-34.0101560,151.2037730,1030,211
+2342,Kurrajong Public School,Primary School,-33.5551960,150.6626530,1051,139
+2343,Kurrajong East Public School,Primary School,-33.5111720,150.7772600,974,81
+2344,Kurrajong North Public School,Primary School,-33.5418150,150.6394460,1018,67
+2360,Lakemba Public School,Primary School,-33.9236150,151.0700460,999,428
+2368,Lane Cove Public School,Primary School,-33.8165140,151.1691340,1178,688
+2373,La Perouse Public School,Primary School,-33.9783520,151.2354230,920,111
+2381,Lawson Public School,Primary School,-33.7212170,150.4282430,1000,196
+2394,Lidcombe Public School,Primary School,-33.8610190,151.0469260,1019,762
+2403,Lindfield Public School,Primary School,-33.7807500,151.1689170,1162,584
+2404,Lindfield East Public School,Primary School,-33.7674790,151.1842900,1167,531
+2413,Llandilo Public School,Primary School,-33.7072370,150.7517830,941,155
+2421,Londonderry Public School,Primary School,-33.6474540,150.7369050,939,235
+2431,Luddenham Public School,Primary School,-33.8813310,150.6915230,911,35
+2454,Malabar Public School,Primary School,-33.9622140,151.2485590,1068,244
+2469,Manly West Public School,Primary School,-33.7918750,151.2687530,1147,761
+2472,Maraylya Public School,Primary School,-33.5926810,150.9162640,1018,106
+2480,Maroota Public School,Primary School,-33.4552830,150.9936500,950,31
+2482,Maroubra Bay Public School,Primary School,-33.9442360,151.2530170,1055,269
+2489,Marsden Park Public School,Primary School,-33.6964250,150.8336420,1060,242
+2499,Mascot Public School,Primary School,-33.9285770,151.1924850,1035,397
+2502,Matraville Public School,Primary School,-33.9550640,151.2291110,1046,222
+2510,The Meadows Public School,Primary School,-33.7813650,150.9425670,984,335
+2520,Menai Public School,Primary School,-34.0121300,151.0065870,1036,154
+2531,Merrylands Public School,Primary School,-33.8405160,150.9760470,936,620
+2542,Middle Dural Public School,Primary School,-33.6449600,151.0231780,1007,31
+2543,Middle Harbour Public School,Primary School,-33.8228200,151.2327000,1162,423
+2560,Milperra Public School,Primary School,-33.9420770,150.9797790,1027,317
+2565,Milton Public School,Primary School,-35.3141490,150.4358160,1024,823
+2572,Minto Public School,Primary School,-34.0299790,150.8472660,1010,220
+2574,Miranda Public School,Primary School,-34.0346450,151.0974050,1024,300
+2581,Mittagong Public School,Primary School,-34.4480440,150.4443800,992,536
+2593,Mona Vale Public School,Primary School,-33.6769980,151.3004040,1096,671
+2624,Mortdale Public School,Primary School,-33.9729010,151.0809950,1096,350
+2625,Mortlake Public School,Primary School,-33.8498290,151.1038610,1081,261
+2631,Moss Vale Public School,Primary School,-34.5506390,150.3664340,985,442
+2640,Mount Hunter Public School,Primary School,-34.0717700,150.6364300,1054,32
+2642,Mount Keira Public School,Primary School,-34.4113830,150.8562240,1072,91
+2643,Mount Kembla Public School,Primary School,-34.4323990,150.8171140,1050,159
+2648,Mount Pritchard Public School,Primary School,-33.8998450,150.9000070,951,368
+2659,Mulgoa Public School,Primary School,-33.8365050,150.6503440,980,103
+2704,Narellan Public School,Primary School,-34.0427640,150.7337690,969,291
+2706,Narrabeen Lakes Public School,Primary School,-33.7203230,151.2974130,1091,364
+2730,Neutral Bay Public School,Primary School,-33.8326100,151.2196050,1169,641
+2740,Newport Public School,Primary School,-33.6605610,151.3122370,1093,556
+2744,Newtown North Public School,Primary School,-33.8918210,151.1853920,1132,221
+2749,Nicholson Street Public School,Primary School,-33.8557440,151.1931880,1151,95
+2760,Normanhurst Public School,Primary School,-33.7233320,151.0980260,1139,372
+2761,Northbridge Public School,Primary School,-33.8130340,151.2185970,1181,364
+2763,Northmead Public School,Primary School,-33.7865110,150.9907530,1082,614
+2764,North Rocks Public School,Primary School,-33.7684250,151.0251480,1137,861
+2766,North Sydney Public School,Primary School,-33.8348190,151.2036850,1144,756
+2769,Nowra Public School,Primary School,-34.8794070,150.6005200,904,517
+2789,Oakdale Public School,Primary School,-34.0789070,150.5081970,945,141
+2793,The Oaks Public School,Primary School,-34.0783850,150.5717240,977,308
+2794,Oakville Public School,Primary School,-33.6204520,150.8705400,1032,612
+2796,Oatley Public School,Primary School,-33.9837410,151.0803320,1126,365
+2801,Old Guildford Public School,Primary School,-33.8674840,150.9865080,903,411
+2812,Orange Grove Public School,Primary School,-33.8722780,151.1586780,1132,519
+2815,Orchard Hills Public School,Primary School,-33.7830290,150.7213650,995,242
+2818,Otford Public School,Primary School,-34.2121980,151.0015070,1104,48
+2826,Padstow Park Public School,Primary School,-33.9549550,151.0308820,1019,334
+2838,Parklea Public School,Primary School,-33.7258850,150.9347600,1083,566
+2840,Parramatta Public School,Primary School,-33.8168210,151.0083740,1134,671
+2842,Parramatta North Public School,Primary School,-33.8039510,151.0046940,1077,253
+2843,Parramatta West Public School,Primary School,-33.8244720,150.9909680,1029,949
+2849,Peakhurst Public School,Primary School,-33.9554020,151.0623060,1043,412
+2857,Pennant Hills Public School,Primary School,-33.7358000,151.0680580,1143,490
+2858,West Pennant Hills Public School,Primary School,-33.7460750,151.0504910,1134,510
+2859,Penrith Public School,Primary School,-33.7559260,150.7043900,986,524
+2861,Penshurst Public School,Primary School,-33.9626360,151.0877020,1061,458
+2867,Picton Public School,Primary School,-34.1762400,150.6093460,991,307
+2884,Pitt Town Public School,Primary School,-33.5838870,150.8596380,987,290
+2887,Plumpton Public School,Primary School,-33.7491580,150.8385560,981,504
+2896,Port Kembla Public School,Primary School,-34.4860900,150.9147240,1014,278
+2901,Prestons Public School,Primary School,-33.9464200,150.8899610,962,586
+2904,Primbee Public School,Primary School,-34.5014210,150.8823020,943,88
+2910,Punchbowl Public School,Primary School,-33.9306130,151.0559050,976,528
+2913,Putney Public School,Primary School,-33.8245620,151.1109730,1114,357
+2918,Quakers Hill Public School,Primary School,-33.7374670,150.8852650,1097,962
+2926,Leppington Public School,Primary School,-33.9592690,150.8109010,1032,507
+2930,Rainbow Street Public School,Primary School,-33.9246470,151.2371640,1122,454
+2950,Regents Park Public School,Primary School,-33.8855180,151.0246930,968,268
+2951,Regentville Public School,Primary School,-33.7772800,150.6683110,1003,523
+2958,Revesby Public School,Primary School,-33.9444490,151.0171450,999,303
+2965,Richmond North Public School,Primary School,-33.5805910,150.7168710,984,309
+2970,Riverstone Public School,Primary School,-33.6783870,150.8710190,986,599
+2971,Robertson Public School,Primary School,-34.5896250,150.5924830,1025,147
+2973,Rockdale Public School,Primary School,-33.9526260,151.1416810,1053,321
+2988,Rose Bay Public School,Primary School,-33.8730110,151.2709620,1145,377
+2994,Roseville Public School,Primary School,-33.7818830,151.1886660,1172,520
+2999,Rossmore Public School,Primary School,-33.9464930,150.7708570,937,113
+3008,Rouse Hill Public School,Primary School,-33.6792190,150.9209850,1093,1058
+3020,Rydalmere Public School,Primary School,-33.8143170,151.0447050,1018,151
+3021,Ryde Public School,Primary School,-33.8125520,151.1080150,1096,497
+3022,North Ryde Public School,Primary School,-33.7947660,151.1200420,1123,316
+3023,West Ryde Public School,Primary School,-33.8083630,151.0850970,1117,512
+3029,St Johns Park Public School,Primary School,-33.8872040,150.8992780,1023,673
+3031,St Marys Public School,Primary School,-33.7683640,150.7706340,954,258
+3032,St Peters Public School,Primary School,-33.9129930,151.1766960,1099,154
+3038,Sans Souci Public School,Primary School,-33.9949900,151.1292300,1060,523
+3045,Scarborough Public School,Primary School,-34.2661820,150.9660360,1080,54
+3046,Schofields Public School,Primary School,-33.6931150,150.8752470,1086,1119
+3053,Seven Hills North Public School,Primary School,-33.7599760,150.9550410,1066,246
+3060,Shellharbour Public School,Primary School,-34.5789680,150.8651090,999,368
+3073,Smithfield Public School,Primary School,-33.8535830,150.9334950,948,517
+3095,Springwood Public School,Primary School,-33.7046130,150.5734720,1059,370
+3103,Stanwell Park Public School,Primary School,-34.2287150,150.9845360,1112,150
+3104,Warrawong Public School,Primary School,-34.4813670,150.8778470,891,276
+3123,Strathfield North Public School,Primary School,-33.8545310,151.0920400,1112,508
+3124,Strathfield South Public School,Primary School,-33.8907800,151.0847020,1084,423
+3129,Summer Hill Public School,Primary School,-33.8958150,151.1358530,1167,662
+3136,Sutherland Public School,Primary School,-34.0330010,151.0591490,1101,344
+3143,Sylvania Public School,Primary School,-34.0081180,151.1120770,1038,167
+3148,Tahmoor Public School,Primary School,-34.2276630,150.5889510,927,525
+3168,Taren Point Public School,Primary School,-34.0180800,151.1226900,1043,114
+3185,Terara Public School,Primary School,-34.8666330,150.6303800,1009,96
+3190,Terrey Hills Public School,Primary School,-33.6857230,151.2226190,1100,183
+3200,Thirlmere Public School,Primary School,-34.2048320,150.5693110,959,401
+3201,Thirroul Public School,Primary School,-34.3152100,150.9187010,1119,367
+3226,Tomerong Public School,Primary School,-35.0549730,150.5871820,973,116
+3240,Toongabbie Public School,Primary School,-33.7871810,150.9666670,1063,381
+3288,Turramurra North Public School,Primary School,-33.7147240,151.1478160,1170,196
+3302,Ulladulla Public School,Primary School,-35.3551860,150.4694340,978,689
+3305,Ultimo Public School,Primary School,-33.8776740,151.1956070,1088,483
+3308,Unanderra Public School,Primary School,-34.4454560,150.8347040,992,348
+3310,Undercliffe Public School,Primary School,-33.9240860,151.1386010,1092,152
+3325,Vaucluse Public School,Primary School,-33.8504780,151.2811660,1145,217
+3328,Carramar Public School,Primary School,-33.8855120,150.9692040,931,227
+3329,Vineyard Public School,Primary School,-33.6473520,150.8579350,955,97
+3334,Waitara Public School,Primary School,-33.7081190,151.1115860,1148,972
+3346,Wallacia Public School,Primary School,-33.8626950,150.6416130,959,53
+3390,Warrawee Public School,Primary School,-33.7294840,151.1212360,1170,622
+3396,Waterfall Public School,Primary School,-34.1375980,150.9959770,1031,17
+3423,Wentworthville Public School,Primary School,-33.8140040,150.9686130,1111,863
+3441,Wilberforce Public School,Primary School,-33.5587040,150.8397630,992,326
+3449,Willoughby Public School,Primary School,-33.8021970,151.2001230,1143,905
+3453,Athelstane Public School,Primary School,-33.9374450,151.1383620,1003,277
+3459,Windsor Public School,Primary School,-33.6103660,150.8164130,944,125
+3470,Wisemans Ferry Public School,Primary School,-33.3859580,150.9841330,946,44
+3477,Wollongong West Public School,Primary School,-34.4245970,150.8715090,991,243
+3510,Woonona Public School,Primary School,-34.3455690,150.9068060,1070,519
+3537,Yanderra Public School,Primary School,-34.3204750,150.5712440,934,35
+3593,Oyster Bay Public School,Primary School,-34.0077900,151.0806930,1098,416
+3615,Kemps Creek Public School,Primary School,-33.8828050,150.7902990,947,114
+3632,Fairfield Heights Public School,Primary School,-33.8660940,150.9402720,893,642
+3659,Sussex Inlet Public School,Primary School,-35.1673020,150.5841940,956,255
+3668,Cronulla South Public School,Primary School,-34.0661100,151.1542010,1093,261
+3673,St Georges Basin Public School,Primary School,-35.0906980,150.5639170,959,365
+3678,Warwick Farm Public School,Primary School,-33.9096420,150.9294090,951,219
+3698,Chester Hill Public School,Primary School,-33.8855970,151.0016100,958,578
+3702,Georges Hall Public School,Primary School,-33.9124350,150.9922000,1017,685
+3703,South Coogee Public School,Primary School,-33.9333330,151.2540900,1095,376
+3719,Annangrove Public School,Primary School,-33.6674170,150.9525500,1096,142
+3735,Woronora River Public School,Primary School,-34.0265750,151.0411140,1054,70
+3736,Balgowlah Heights Public School,Primary School,-33.8059850,151.2587540,1177,651
+3743,Riverwood Public School,Primary School,-33.9472080,151.0465860,958,126
+3744,Warragamba Public School,Primary School,-33.8909240,150.6053900,958,434
+3748,Belrose Public School,Primary School,-33.7272350,151.2166450,1111,186
+3765,Bundeena Public School,Primary School,-34.0867920,151.1524220,1067,174
+3777,Pymble Public School,Primary School,-33.7322690,151.1410890,1176,519
+3789,Condell Park Public School,Primary School,-33.9254860,151.0136740,968,586
+3792,Avalon Public School,Primary School,-33.6393770,151.3267390,1094,666
+3794,Bald Face Public School,Primary School,-33.9967520,151.1069050,1123,246
+3796,Lugarno Public School,Primary School,-33.9849560,151.0446760,1099,272
+3797,Oatley West Public School,Primary School,-33.9790060,151.0654590,1132,519
+3808,Chullora Public School,Primary School,-33.8953710,151.0602490,965,430
+3820,Tarrawanna Public School,Primary School,-34.3807640,150.8902460,982,164
+3822,Sutherland North Public School,Primary School,-34.0267850,151.0670840,1073,225
+3826,Gwynneville Public School,Primary School,-34.4172330,150.8793640,1065,271
+3827,Narraweena Public School,Primary School,-33.7492000,151.2736390,1059,511
+3829,Jannali Public School,Primary School,-34.0179450,151.0609090,1062,139
+3830,Ramsgate Public School,Primary School,-33.9814310,151.1435490,1039,447
+3831,Chalmers Road School,Schools for Specific Purposes,-33.8795690,151.0816130,1006,79
+3833,Wahroonga Public School,Primary School,-33.7155830,151.1284760,1156,508
+3840,Parramatta East Public School,Primary School,-33.8060810,151.0177660,1091,465
+3846,Melrose Park Public School,Primary School,-33.8148490,151.0719390,1087,163
+3854,Hazelbrook Public School,Primary School,-33.7265540,150.4593990,1044,356
+3855,Turramurra Public School,Primary School,-33.7452580,151.1143050,1181,531
+3860,Oak Flats Public School,Primary School,-34.5625700,150.8175460,959,416
+3862,Denistone East Public School,Primary School,-33.7943000,151.0965710,1127,790
+3863,Meadowbank Public School,Primary School,-33.8129000,151.0921000,1095,642
+3866,Towradgi Public School,Primary School,-34.3889370,150.8999660,1031,134
+3867,Lake Illawarra South Public School,Primary School,-34.5395230,150.8593020,954,177
+3869,Yagoona Public School,Primary School,-33.9091740,151.0267160,986,556
+3871,Wattle Grove Public School,Primary School,-33.9586540,150.9374820,1035,427
+3872,Greenwell Point Public School,Primary School,-34.9074450,150.7303960,943,106
+3873,Dobroyd Point Public School,Primary School,-33.8744160,151.1406920,1149,116
+3875,Narwee Public School,Primary School,-33.9481860,151.0686500,1001,246
+3877,Corrimal East Public School,Primary School,-34.3779880,150.9065320,1046,297
+3881,Mount St Thomas Public School,Primary School,-34.4369110,150.8700480,1070,354
+3883,Westmead Public School,Primary School,-33.8101710,150.9852910,1117,717
+3885,Mount Colah Public School,Primary School,-33.6729470,151.1156950,1098,442
+3886,McCallums Hill Public School,Primary School,-33.9348910,151.0847580,1001,330
+3896,Como West Public School,Primary School,-34.0047440,151.0605050,1109,275
+3905,Pagewood Public School,Primary School,-33.9421040,151.2141720,1085,207
+3906,Narrabeen North Public School,Primary School,-33.6990950,151.2981340,1076,580
+3908,Lane Cove West Public School,Primary School,-33.8098860,151.1520030,1163,474
+3914,Grays Point Public School,Primary School,-34.0586560,151.0723000,1113,353
+3918,Killara Public School,Primary School,-33.7654730,151.1484360,1148,273
+3919,Castle Cove Public School,Primary School,-33.7833750,151.2019730,1167,273
+3924,East Hills Public School,Primary School,-33.9579530,150.9919750,986,130
+3925,Curl Curl North Public School,Primary School,-33.7646390,151.2893140,1116,699
+3931,Seven Hills Public School,Primary School,-33.7700310,150.9374880,1033,131
+3935,Crown Street Public School,Primary School,-33.8822530,151.2152200,1114,288
+3943,Gordon West Public School,Primary School,-33.7603180,151.1392230,1150,424
+3944,Beverly Hills North Public School,Primary School,-33.9406060,151.0748370,1030,352
+3948,Tempe Public School,Primary School,-33.9209350,151.1609940,1096,346
+3950,Manly Village Public School,Primary School,-33.7994000,151.2876270,1151,532
+3951,Marrickville West Public School,Primary School,-33.9144680,151.1450730,1070,411
+3952,Marrickville Public School,Primary School,-33.9067050,151.1626580,1090,213
+3953,Waverley Public School,Primary School,-33.8981740,151.2515390,1150,263
+3954,Wollongong Public School,Primary School,-34.4228610,150.8967260,1084,579
+3956,Beaumont Road Public School,Primary School,-33.7742890,151.1462710,1164,310
+3957,Woolooware Public School,Primary School,-34.0454540,151.1462330,1086,462
+3958,Padstow Heights Public School,Primary School,-33.9665190,151.0300010,1053,297
+3960,Waniora Public School,Primary School,-34.3367840,150.9191460,1077,264
+3964,Figtree Public School,Primary School,-34.4408410,150.8544430,1028,264
+3970,Collaroy Plateau Public School,Primary School,-33.7329700,151.2934400,1109,452
+3971,Beacon Hill Public School,Primary School,-33.7516300,151.2605840,1099,459
+3972,Caringbah North Public School,Primary School,-34.0365740,151.1230790,1086,538
+3973,Russell Vale Public School,Primary School,-34.3594830,150.9068280,1040,262
+3976,Farmborough Road Public School,Primary School,-34.4603220,150.8348180,961,226
+3977,Villawood East Public School,Primary School,-33.8901540,150.9860130,898,301
+3979,Bellambi Public School,Primary School,-34.3712010,150.9144040,807,182
+3980,Cabramatta West Public School,Primary School,-33.8975150,150.9229850,950,477
+3981,Chester Hill North Public School,Primary School,-33.8723520,151.0010390,950,400
+3983,Canley Heights Public School,Primary School,-33.8848120,150.9226110,935,529
+3984,Balgowlah North Public School,Primary School,-33.7832670,151.2464570,1169,381
+3985,Gordon East Public School,Primary School,-33.7458200,151.1562030,1163,195
+3986,Yennora Public School,Primary School,-33.8668260,150.9709930,933,244
+3993,Pendle Hill Public School,Primary School,-33.8102970,150.9539640,1032,309
+3997,Hilltop Road Public School,Primary School,-33.8263310,150.9733190,971,762
+3999,Richmond Public School,Primary School,-33.5989370,150.7575140,1047,298
+4000,Guildford West Public School,Primary School,-33.8476720,150.9664960,945,366
+4004,Jannali East Public School,Primary School,-34.0191520,151.0723200,1081,313
+4005,Warilla Public School,Primary School,-34.5571720,150.8541940,937,279
+4009,Fairvale Public School,Primary School,-33.8769390,150.9407180,919,503
+4011,Lake Heights Public School,Primary School,-34.4896680,150.8680470,941,147
+4012,Panania North Public School,Primary School,-33.9444990,150.9996310,1026,441
+4013,Peakhurst West Public School,Primary School,-33.9620210,151.0494290,1023,291
+4015,Mowbray Public School,Primary School,-33.8039430,151.1558950,1143,714
+4016,Revesby South Public School,Primary School,-33.9605260,151.0173350,1041,312
+4019,Forestville Public School,Primary School,-33.7615820,151.2128030,1141,462
+4021,Manly Vale Public School,Primary School,-33.7834970,151.2597600,1129,553
+4024,Sylvania Heights Public School,Primary School,-34.0127240,151.0973440,1056,482
+4029,Dundas Public School,Primary School,-33.8044240,151.0363990,1070,312
+4037,Cringila Public School,Primary School,-34.4719750,150.8698700,936,163
+4038,Epping Heights Public School,Primary School,-33.7626950,151.0740800,1152,396
+4041,Eastwood Heights Public School,Primary School,-33.7819140,151.0954630,1119,416
+4042,Lindsay Park Public School,Primary School,-34.4300040,150.8609420,1068,334
+4049,Mount Kuring-gai Public School,Primary School,-33.6574740,151.1356040,1083,132
+4051,Penshurst West Public School,Primary School,-33.9621150,151.0721760,1047,220
+4055,Oxley Park Public School,Primary School,-33.7714510,150.7888940,953,601
+4056,Rooty Hill Public School,Primary School,-33.7692920,150.8404350,990,645
+4057,Birrong Public School,Primary School,-33.8955960,151.0200700,967,451
+4058,Leumeah Public School,Primary School,-34.0494250,150.8403730,1034,516
+4059,Wattawa Heights Public School,Primary School,-33.9149210,151.0120950,939,196
+4060,Cambridge Park Public School,Primary School,-33.7470170,150.7259390,926,523
+4061,Blacktown North Public School,Primary School,-33.7587900,150.9131340,1042,354
+4064,Macquarie Fields Public School,Primary School,-33.9953250,150.8824860,1048,828
+4065,Villawood North Public School,Primary School,-33.8771110,150.9724540,937,250
+4066,Windsor South Public School,Primary School,-33.6182210,150.8040360,858,333
+4067,Matraville Soldiers Settlement Public School,Primary School,-33.9580390,151.2399950,934,114
+4071,Oatlands Public School,Primary School,-33.8000880,151.0235210,1072,159
+4075,Kirrawee Public School,Primary School,-34.0334670,151.0774900,1050,326
+4077,Illawong Public School,Primary School,-33.9991330,151.0426890,1069,191
+4083,Kemblawarra Public School,Primary School,-34.4892840,150.8932540,892,153
+4084,Lilli Pilli Public School,Primary School,-34.0665920,151.1183870,1113,323
+4088,Padstow North Public School,Primary School,-33.9453020,151.0314210,1036,305
+4092,Hannans Road Public School,Primary School,-33.9452710,151.0575990,987,106
+4095,Mount Ousley Public School,Primary School,-34.3988690,150.8882500,1079,193
+4103,Telopea Public School,Primary School,-33.7970320,151.0436400,991,139
+4106,Nowra Hill Public School,Primary School,-34.9354200,150.5662230,986,131
+4116,Blacktown West Public School,Primary School,-33.7704410,150.8930570,992,443
+4121,Albion Park Rail Public School,Primary School,-34.5675500,150.7986680,894,346
+4122,Miranda North Public School,Primary School,-34.0319920,151.1127300,1046,291
+4123,Rydalmere East Public School,Primary School,-33.8171440,151.0581800,1007,104
+4124,Yowie Bay Public School,Primary School,-34.0481550,151.1027610,1093,329
+4125,Ermington West Public School,Primary School,-33.8058940,151.0583680,1022,104
+4126,Campbelltown North Public School,Primary School,-34.0612010,150.8265890,967,358
+4138,Penrith South Public School,Primary School,-33.7639010,150.7006370,958,441
+4142,Bankstown West Public School,Primary School,-33.9155280,151.0196390,992,317
+4147,Erskineville Public School,Primary School,-33.9008810,151.1861120,1155,334
+4148,Castlereagh Public School,Primary School,-33.6670280,150.6759680,968,126
+4151,Tower Street Public School,Primary School,-33.9563830,151.0073730,998,154
+4157,Yates Avenue Public School,Primary School,-33.7956080,151.0583980,1040,155
+4160,Kent Road Public School,Primary School,-33.7874150,151.1089360,1133,1007
+4161,Liverpool West Public School,Primary School,-33.9271010,150.9076910,920,668
+4162,Seven Hills West Public School,Primary School,-33.7659870,150.9216050,1001,324
+4164,Truscott Street Public School,Primary School,-33.7940970,151.1309180,1144,265
+4165,Epping North Public School,Primary School,-33.7576430,151.0954250,1174,382
+4166,Marayong Public School,Primary School,-33.7566090,150.8953040,981,557
+4180,Berkeley West Public School,Primary School,-34.4754970,150.8410000,868,157
+4191,Lalor Park Public School,Primary School,-33.7605040,150.9312500,916,187
+4192,Bert Oldfield Public School,Primary School,-33.7775050,150.9245370,1015,175
+4193,Blacktown South Public School,Primary School,-33.7801930,150.9051750,1042,936
+4195,Warrimoo Public School,Primary School,-33.7280560,150.6002170,1052,146
+4198,Casula Public School,Primary School,-33.9442180,150.9092000,980,660
+4199,Elanora Heights Public School,Primary School,-33.7036720,151.2847510,1087,387
+4200,Allambie Heights Public School,Primary School,-33.7661500,151.2492080,1138,406
+4205,St Marys North Public School,Primary School,-33.7562310,150.7825960,873,345
+4210,Mount Pritchard East Public School,Primary School,-33.9050970,150.9120440,943,214
+4212,Quakers Hill East Public School,Primary School,-33.7324840,150.9143590,1101,655
+4217,Banksia Road Public School,Primary School,-33.9068980,151.0501100,980,512
+4221,Loftus Public School,Primary School,-34.0469790,151.0488860,1079,337
+4222,Darcy Road Public School,Primary School,-33.8019540,150.9659900,1122,576
+4230,Laguna Street Public School,Primary School,-34.0463400,151.1128500,1084,440
+4241,Cromer Public School,Primary School,-33.7380090,151.2746610,1091,468
+4246,Illaroo Road Public School,Primary School,-34.8590640,150.5900070,992,451
+4248,Vardys Road Public School,Primary School,-33.7571480,150.9427650,1038,437
+4249,Wheeler Heights Public School,Primary School,-33.7277900,151.2847640,1086,430
+4250,Randwick Public School,Primary School,-33.9106450,151.2417140,1155,853
+4256,Nowra East Public School,Primary School,-34.8824430,150.6077320,784,420
+4257,Ryde East Public School,Primary School,-33.8071390,151.1258640,1115,347
+4258,Lynwood Park Public School,Primary School,-33.7544080,150.9263730,988,223
+4259,Burraneer Bay Public School,Primary School,-34.0510260,151.1327810,1101,573
+4266,Lakelands Public School,Primary School,-34.5050020,150.7956020,952,370
+4274,Hornsby Heights Public School,Primary School,-33.6701140,151.0979890,1104,420
+4275,Normanhurst West Public School,Primary School,-33.7210610,151.0884360,1136,363
+4276,Thornleigh West Public School,Primary School,-33.7238640,151.0721630,1142,477
+4277,Campbelltown East Public School,Primary School,-34.0722990,150.8317530,927,380
+4278,Marsden Road Public School,Primary School,-33.9164910,150.9128410,977,726
+4279,St Marys South Public School,Primary School,-33.7800520,150.7763850,945,319
+4282,Marayong Heights Public School,Primary School,-33.7426670,150.8964250,975,283
+4283,West Pymble Public School,Primary School,-33.7639370,151.1244010,1173,250
+4285,Bennett Road Public School,Primary School,-33.7834990,150.7924620,912,646
+4286,Camden South Public School,Primary School,-34.0697410,150.6956300,1021,712
+4288,Holsworthy Public School,Primary School,-33.9563420,150.9533530,1100,563
+4289,Lurnea Public School,Primary School,-33.9320820,150.8919250,906,440
+4290,Mount Druitt Public School,Primary School,-33.7639840,150.8125090,961,565
+4291,Balarang Public School,Primary School,-34.5597600,150.8311150,974,268
+4292,Engadine West Public School,Primary School,-34.0595190,151.0025660,1057,541
+4293,St Ives North Public School,Primary School,-33.7186720,151.1636350,1164,846
+4294,Roselea Public School,Primary School,-33.7652590,151.0525200,1112,306
+4296,Woonona East Public School,Primary School,-34.3522610,150.9154530,1037,200
+4298,Yarrawarrah Public School,Primary School,-34.0565740,151.0261370,1081,249
+4299,Chifley Public School,Primary School,-33.9658300,151.2421580,954,227
+4310,Walters Road Public School,Primary School,-33.7847580,150.8921480,997,523
+4311,Bardia Public School,Primary School,-33.9752800,150.8579230,1070,953
+4312,Ringrose Public School,Primary School,-33.8201810,150.9593990,1002,339
+4313,Blaxland East Public School,Primary School,-33.7469370,150.6236320,1068,379
+4314,Harrington Street Public School,Primary School,-33.8885950,150.9087250,1000,740
+4319,Sadleir Public School,Primary School,-33.9158430,150.8910290,883,351
+4323,Peakhurst South Public School,Primary School,-33.9729230,151.0559860,1061,313
+4327,Marayong South Public School,Primary School,-33.7601280,150.8852360,1010,286
+4328,Sherwood Grange Public School,Primary School,-33.8367840,150.9601030,992,246
+4331,St Ives Public School,Primary School,-33.7381990,151.1665000,1155,465
+4333,Warilla North Public School,Primary School,-34.5466210,150.8528300,872,167
+4336,Heckenberg Public School,Primary School,-33.9087840,150.8905430,848,209
+4337,Busby Public School,Primary School,-33.9115610,150.8813130,892,243
+4338,Miller Public School,Primary School,-33.9214540,150.8768810,880,266
+4339,Kingswood South Public School,Primary School,-33.7692870,150.7118490,956,304
+4342,Picnic Point Public School,Primary School,-33.9691190,151.0102430,1101,360
+4344,Ashcroft Public School,Primary School,-33.9163950,150.8983900,887,284
+4346,Wadangali Public School,Primary School,-33.7411910,150.7114570,810,166
+4354,Faulconbridge Public School,Primary School,-33.6910220,150.5446930,1063,368
+4355,Smithfield West Public School,Primary School,-33.8576080,150.9178800,900,300
+4357,Pleasant Heights Public School,Primary School,-34.3961880,150.8732890,1126,241
+4359,Bilgola Plateau Public School,Primary School,-33.6440210,151.3134060,1121,344
+4360,Cartwright Public School,Primary School,-33.9252840,150.8909430,920,241
+4364,Toongabbie West Public School,Primary School,-33.7925930,150.9572380,1046,268
+4365,Hornsby North Public School,Primary School,-33.6826460,151.0988650,1148,937
+4366,Toongabbie East Public School,Primary School,-33.7972740,150.9802740,898,107
+4368,Wakehurst Public School,Primary School,-33.7385270,151.2181010,1126,407
+4369,Lewisham Public School,Primary School,-33.8977460,151.1460760,1121,198
+4377,Baulkham Hills North Public School,Primary School,-33.7519270,150.9999570,1130,876
+4378,Whalan Public School,Primary School,-33.7529170,150.8096640,870,340
+4381,Shelley Public School,Primary School,-33.7891610,150.9178630,1001,435
+4382,Jasper Road Public School,Primary School,-33.7613160,150.9822690,1132,803
+4386,Killarney Heights Public School,Primary School,-33.7749420,151.2161510,1150,661
+4389,Gymea North Public School,Primary School,-34.0264570,151.0883210,1075,362
+4391,Lansvale East Public School,Primary School,-33.8979930,150.9641090,969,117
+4393,Carlingford West Public School,Primary School,-33.7823700,151.0371700,1119,1636
+4395,Mount Warrigal Public School,Primary School,-34.5537880,150.8446100,885,185
+4396,Busby West Public School,Primary School,-33.9060990,150.8744500,895,304
+4399,Hayes Park Public School,Primary School,-34.4915840,150.8163210,972,601
+4400,St Ives Park Public School,Primary School,-33.7240820,151.1787750,1113,143
+4401,Murray Farm Public School,Primary School,-33.7661190,151.0401730,1142,787
+4402,Tregear Public School,Primary School,-33.7458830,150.7943210,817,325
+4403,Bradbury Public School,Primary School,-34.0859980,150.8126900,987,704
+4405,Beresford Road Public School,Primary School,-33.8148640,150.9429450,1033,580
+4408,Lethbridge Park Public School,Primary School,-33.7379640,150.8001090,855,437
+4409,Koonawarra Public School,Primary School,-34.5011930,150.8078830,838,192
+4417,Winston Hills Public School,Primary School,-33.7734640,150.9811060,1104,636
+4420,Nuwarra Public School,Primary School,-33.9332410,150.9514990,997,508
+4422,Emerton Public School,Primary School,-33.7447380,150.8054780,873,218
+4423,Mount Brown Public School,Primary School,-34.5158850,150.7848170,975,346
+4424,Lapstone Public School,Primary School,-33.7721170,150.6313270,1113,158
+4431,Marton Public School,Primary School,-34.0464920,151.0242320,1063,318
+4432,Mimosa Public School,Primary School,-33.7433430,151.2059090,1119,562
+4433,Wideview Public School,Primary School,-33.6084990,151.1415100,1102,321
+4435,Mount Riverview Public School,Primary School,-33.7295100,150.6325850,1050,231
+4436,Winmalee Public School,Primary School,-33.6702720,150.6107830,1043,359
+4440,Cherrybrook Public School,Primary School,-33.7312770,151.0420560,1164,886
+4441,Crestwood Public School,Primary School,-33.7491410,150.9721970,1139,633
+4442,Emu Heights Public School,Primary School,-33.7366520,150.6488180,1006,237
+4444,Metella Road Public School,Primary School,-33.7939670,150.9347560,1072,676
+4446,Dawson Public School,Primary School,-33.7453690,150.8160170,898,293
+4447,Hebersham Public School,Primary School,-33.7481030,150.8259240,904,515
+4449,Madang Avenue Public School,Primary School,-33.7599580,150.8048460,864,320
+4452,Hobartville Public School,Primary School,-33.6036490,150.7422810,959,355
+4453,Blackett Public School,Primary School,-33.7396050,150.8158580,839,288
+4458,Briar Road Public School,Primary School,-34.0891030,150.8276730,835,263
+4460,Curran Public School,Primary School,-33.9931450,150.8994260,883,275
+4461,Guise Public School,Primary School,-33.9874480,150.8969200,880,221
+4462,Figtree Heights Public School,Primary School,-34.4315260,150.8555040,1061,181
+4463,Flinders Public School,Primary School,-34.5821820,150.8502400,1004,518
+4464,Sanctuary Point Public School,Primary School,-35.1048440,150.6285850,909,408
+4466,Mawarra Public School,Primary School,-34.0612450,150.7122000,1017,386
+4467,King Park Public School,Primary School,-33.8791470,150.9107010,985,396
+4470,Willmot Public School,Primary School,-33.7257470,150.7944010,817,162
+4471,Winston Heights Public School,Primary School,-33.7748500,150.9678940,1103,304
+4473,Werrington Public School,Primary School,-33.7551250,150.7452930,963,519
+4474,Widemere Public School,Primary School,-33.8341740,150.9398970,1036,169
+4475,Leonay Public School,Primary School,-33.7643200,150.6504980,1049,191
+4476,Shalvey Public School,Primary School,-33.7266050,150.8094390,837,258
+4479,John Warby Public School,Primary School,-34.0822250,150.8344340,907,228
+4480,Bidwill Public School,Primary School,-33.7335470,150.8259340,825,410
+4481,St Andrews Public School,Primary School,-34.0225320,150.8313620,995,761
+4482,York Public School,Primary School,-33.7771110,150.6981240,973,515
+4483,Grose View Public School,Primary School,-33.5944680,150.6648500,1005,265
+4484,Cambridge Gardens Public School,Primary School,-33.7372240,150.7220080,965,341
+4485,Culburra Public School,Primary School,-34.9331980,150.7622860,952,219
+4488,Kareela Public School,Primary School,-34.0128940,151.0819910,1102,272
+4489,Ruse Public School,Primary School,-34.0669490,150.8415730,973,483
+4490,Campbellfield Public School,Primary School,-34.0376840,150.8474220,992,351
+4491,Sackville Street Public School,Primary School,-34.0110680,150.8636070,971,474
+4492,Woodland Road Public School,Primary School,-34.0970720,150.8150780,959,275
+4493,Noumea Public School,Primary School,-33.7326060,150.8098920,866,260
+4494,Hampden Park Public School,Primary School,-33.9149570,151.0740290,966,859
+4496,Dulwich Hill Public School,Primary School,-33.9061630,151.1402870,1099,358
+4498,Minnamurra Public School,Primary School,-34.6248700,150.8527730,1068,464
+4499,Newbridge Heights Public School,Primary School,-33.9260680,150.9520690,1055,440
+4500,Nareena Hills Public School,Primary School,-34.4257650,150.8478700,1080,209
+4501,Barrack Heights Public School,Primary School,-34.5590850,150.8460320,873,192
+4502,Petersham Public School,Primary School,-33.8956470,151.1501750,1137,232
+4504,Crawford Public School,Primary School,-33.7547900,150.8688250,914,387
+4505,Ambarvale Public School,Primary School,-34.0864230,150.7981920,944,433
+4507,Bonnet Bay Public School,Primary School,-34.0126070,151.0562570,1090,197
+4509,Sarah Redfern Public School,Primary School,-34.0276500,150.8509100,991,311
+4510,Claymore Public School,Primary School,-34.0431250,150.8095170,903,236
+4516,Eastlakes Public School,Primary School,-33.9280650,151.2138360,1046,154
+4518,The Grange Public School,Primary School,-34.0220510,150.8573580,981,282
+4525,Braddock Public School,Primary School,-33.7224920,150.7083820,880,332
+4526,Matthew Pearce Public School,Primary School,-33.7581830,150.9635540,1177,1270
+4527,Clairgate Public School,Primary School,-33.7963290,150.7992280,982,409
+4528,Kings Langley Public School,Primary School,-33.7451310,150.9244330,1081,567
+4529,Glenwood Public School,Primary School,-33.9745420,150.9030280,988,216
+4531,St Clair Public School,Primary School,-33.7963240,150.7868990,975,325
+4535,Blairmount Public School,Primary School,-34.0480070,150.8024440,978,450
+4536,Bangor Public School,Primary School,-34.0195340,151.0291180,1077,503
+4537,Rosemeadow Public School,Primary School,-34.1046470,150.7945370,945,724
+4539,Thomas Acres Public School,Primary School,-34.0936210,150.7892470,942,495
+4541,Werrington County Public School,Primary School,-33.7451300,150.7475540,961,319
+4543,Wilkins Public School,Primary School,-33.9019670,151.1550860,1135,508
+4544,Jamisontown Public School,Primary School,-33.7730600,150.6830830,980,317
+4545,Bonnyrigg Public School,Primary School,-33.8877280,150.8889620,900,238
+4551,Plunkett Street Public School,Primary School,-33.8708790,151.2202400,968,73
+4553,Wiley Park Public School,Primary School,-33.9247530,151.0687610,994,550
+4554,Prairievale Public School,Primary School,-33.8664640,150.8908980,894,419
+4558,Eschol Park Public School,Primary School,-34.0283400,150.8108380,979,326
+4559,Blackwell Public School,Primary School,-33.8063280,150.7830520,980,480
+4560,Samuel Terry Public School,Primary School,-33.7133070,150.7087450,980,521
+4563,William Stimson Public School,Primary School,-33.8546230,150.9057820,973,459
+4567,Governor Philip King Public School,Primary School,-33.8737930,150.8791070,979,568
+4568,Ellison Public School,Primary School,-33.6903500,150.5853270,1051,283
+4569,Robert Townson Public School,Primary School,-34.0161730,150.8188920,988,430
+4571,Banks Public School,Primary School,-33.7937170,150.7730980,971,417
+4572,John Purchase Public School,Primary School,-33.7187980,151.0388950,1168,550
+4573,Tharawal Public School,Primary School,-34.0032890,151.0259290,1085,328
+4574,Samuel Gilbert Public School,Primary School,-33.7131060,150.9920270,1128,643
+4576,William Dean Public School,Primary School,-33.7342590,150.8586930,995,382
+4577,Minchinbury Public School,Primary School,-33.7886200,150.8324270,975,439
+4579,James Erskine Public School,Primary School,-33.8051670,150.8038840,980,486
+4583,Edensor Park Public School,Primary School,-33.8820560,150.8761210,963,286
+4585,Bligh Park Public School,Primary School,-33.6391330,150.7945650,933,283
+4586,Sydney Distance Education Primary School,Primary School,-33.8862700,151.2127060,1094,124
+4590,Hambledon Public School,Primary School,-33.7164500,150.8872110,1072,633
+4591,Glenmore Park Public School,Primary School,-33.7833880,150.6811170,994,455
+4592,Vincentia Public School,Primary School,-35.0733530,150.6695490,1012,251
+4593,Kearns Public School,Primary School,-34.0214860,150.8044460,985,178
+4594,Bonnyrigg Heights Public School,Primary School,-33.8893500,150.8676810,989,769
+4597,Mount Annan Public School,Primary School,-34.0617140,150.7604970,1005,653
+4598,Hassall Grove Public School,Primary School,-33.7354800,150.8385040,959,623
+4599,Barnier Public School,Primary School,-33.7205100,150.9018240,1078,788
+4603,St Helens Park Public School,Primary School,-34.1102320,150.8040350,968,363
+4604,Oakhill Drive Public School,Primary School,-33.7215630,151.0229970,1152,756
+4605,Alfords Point Public School,Primary School,-33.9924030,151.0239900,1037,165
+4608,Glendenning Public School,Primary School,-33.7422300,150.8526380,1025,440
+4610,Mount Terry Public School,Primary School,-34.5916360,150.7799350,982,635
+4613,Hinchinbrook Public School,Primary School,-33.9129860,150.8589200,959,487
+4614,Windsor Park Public School,Primary School,-33.6406410,150.8134920,949,231
+4615,Caddies Creek Public School,Primary School,-33.7362550,150.9262270,1120,868
+4618,North Nowra Public School,Primary School,-34.8555570,150.5771600,908,223
+4619,Henry Fulton Public School,Primary School,-33.7047300,150.7096650,998,219
+4621,Narellan Vale Public School,Primary School,-34.0561290,150.7447180,1006,619
+4622,Claremont Meadows Public School,Primary School,-33.7741780,150.7470140,1012,687
+4624,Greenway Park Public School,Primary School,-33.9380010,150.8375540,1011,620
+4625,Currans Hill Public School,Primary School,-34.0478500,150.7691970,981,545
+4626,Callala Public School,Primary School,-34.9959510,150.7144050,971,151
+4627,Newington Public School,Primary School,-33.8411510,151.0552280,1104,665
+4628,Harrington Park Public School,Primary School,-34.0271450,150.7385270,1035,731
+4630,Beaumont Hills Public School,Primary School,-33.6978090,150.9456590,1107,466
+4631,Surveyors Creek Public School,Primary School,-33.7872770,150.6891730,1007,424
+4634,Dalmeny Public School,Primary School,-33.9472970,150.8713930,1012,671
+4635,Cecil Hills Public School,Primary School,-33.8885970,150.8517310,1017,721
+4638,Ironbark Ridge Public School,Primary School,-33.6873710,150.9332590,1156,754
+4639,Kellyville Ridge Public School,Primary School,-33.7054130,150.9240050,1107,671
+4640,Sherwood Ridge Public School,Primary School,-33.7066720,150.9755870,1114,584
+4641,Shell Cove Public School,Primary School,-34.5956219,150.8541675,1049,463
+4645,Ropes Crossing Public School,Primary School,-33.7334423,150.7830912,1019,789
+4646,Elderslie Public School,Primary School,-34.0544730,150.7217730,1011,539
+4647,Middleton Grange Public School,Primary School,-33.9173350,150.8481990,1010,465
+4648,John Palmer Public School,Primary School,-33.7073970,150.9115250,1125,950
+4649,Tullimbar Public School,Primary School,-34.5785708,150.7552528,1005,483
+4650,Wilton Public School,Primary School,-34.2286780,150.6848330,1018,666
+4651,Oran Park Public School,Primary School,-33.9972800,150.7348500,1027,1407
+4652,Marie Bashir Public School,Primary School,-33.8751680,151.0794240,1104,424
+4653,Riverbank Public School,Primary School,-33.7039590,150.8995250,1141,2030
+4655,Victoria Avenue Public School,Primary School,-33.8477480,151.0833790,1071,340
+4656,Anzac Park Public School,Primary School,-33.8265660,151.2107310,1147,720
+4657,Spring Farm Public School,Primary School,-34.0696380,150.7149570,1009,866
+4658,Lindfield College,Central/Community School,-33.7900620,151.1605090,1152,801.5
+4660,Bayanami Public School,Primary School,-33.8099300,151.0012640,1108,663
+4662,Wentworth Point Public School,Primary School,-33.8237090,151.0801130,1045,672
+4663,Bella Vista Public School,Primary School,-33.7265560,150.9549910,1147,1104
+4664,North Kellyville Public School,Primary School,-33.6913370,150.9550590,1112,1068
+4667,Gledswood Hills Public School,Primary School,-34.0122300,150.7765550,1038,976
+4668,Smalls Road Public School,Primary School,-33.7993930,151.1094650,1114,494
+4669,Jordan Springs Public School,Primary School,-33.7249240,150.7259310,1017,1119
+4670,Galungara Public School,Primary School,-33.7003550,150.8805150,1106,882
+4671,Barramurra Public School,Primary School,-34.0069590,150.7490380,1044,1182
+4672,Denham Court Public School,Primary School,-33.9825000,150.8154000,1068,826
+4673,Northbourne Public School,Primary School,-33.6890866,150.8186977,1095,1711
+4677,Nangamay Public School,Primary School,-33.8030030,150.6816190,1050,413
+4678,Ngarala Public School,Primary School,-33.7810600,151.0691920,1118,380
+4679,Edmondson Park Public School,Primary School,-33.9653160,150.8526750,1077,897
+4681,Green Square Public School,Primary School,-33.9083830,151.2066800,1122,107
+4682,Gregory Hills Public School,Primary School,-34.0250000,150.7800000,1028,647
+4686,Tallawong Public School,Primary School,-33.6868000,150.8991000,1083,121
+4687,Gulyangarri Public School,Primary School,-33.9178480,150.9322410,959,267
+4689,Melonba Public School,Primary School,-33.6997590,150.8036170,1098,776
+4691,Nirimba Fields Public School,Primary School,-33.7146000,150.8728000,1126,210
+4694,Box Hill Public School,Primary School,-33.6422700,150.8921230,1123,271
+5103,Arncliffe West Infants School,Infants School,-33.9318320,151.1451600,1058,86
+5104,Australia Street Infants School,Infants School,-33.8957830,151.1776070,1143,104
+5109,Canterbury South Public School,Primary School,-33.9177760,151.1160130,1038,269
+5112,Taverners Hill Infants School,Infants School,-33.8889550,151.1571990,1129,20
+5114,Ferncourt Public School,Primary School,-33.9213930,151.1514970,1125,285
+5118,Harcourt Public School,Primary School,-33.9089700,151.0958030,1033,373
+5120,Yeo Park Infants School,Infants School,-33.9026920,151.1300550,1144,48
+5126,Merrylands East Public School,Primary School,-33.8419540,150.9892900,955,347
+5132,Russell Lea Public School,Primary School,-33.8614180,151.1425720,1140,428
+5141,Kyeemagh Public School,Primary School,-33.9490200,151.1623050,1057,204
+5148,Bardwell Park Infants School,Infants School,-33.9334280,151.1255500,1088,33
+5188,Sefton Infants School,Infants School,-33.8892370,151.0095880,1027,93
+5191,Hornsby South Public School,Primary School,-33.7134990,151.0951480,1110,534
+5195,Hurstville Grove Infants School,Infants School,-33.9731280,151.0905360,1097,59
+5212,Beauty Point Public School,Primary School,-33.8120080,151.2418830,1154,205
+5220,Lansvale Public School,Primary School,-33.8909770,150.9535550,934,524
+5236,Granville East Public School,Primary School,-33.8482700,151.0099810,923,259
+5241,Mount Lewis Infants School,Infants School,-33.9160840,151.0497600,1047,173
+5246,Bankstown South Infants School,Infants School,-33.9312300,151.0384020,999,141
+5251,Homebush West Public School,Primary School,-33.8664610,151.0667100,1069,424
+5272,Heathcote East Public School,Primary School,-34.0820710,151.0202590,1072,106
+5401,Glenfield Park School,Schools for Specific Purposes,-33.9679310,150.8786010,896,63
+5405,Fisher Road School,Schools for Specific Purposes,-33.7461310,151.2874660,1050,62
+5407,Cromehurst School,Schools for Specific Purposes,-33.7739520,151.1722070,1098,60
+5411,Rowland Hassall School,Schools for Specific Purposes,-33.8677150,150.9890180,889,63
+5423,John Brotchie Nursery School,Other School,-33.9426270,151.1961380,,
+5428,Field of Mars Environmental Education Centre,Environmental Education Centre,-33.8160920,151.1328490,,
+5429,Camden Park Environmental Education Centre,Environmental Education Centre,-34.1200040,150.7096850,,
+5430,Georges River Environmental Education Centre,Environmental Education Centre,-33.9102780,150.9615110,,
+5453,Putland School,Schools for Specific Purposes,-33.7642970,150.7503850,871,65
+5454,Dorchester School,Schools for Specific Purposes,-34.0884740,150.8263310,871,19
+5459,Tallowood School,Schools for Specific Purposes,-33.7070540,150.9521700,1034,98
+5460,Yudi Gunyi School,Schools for Specific Purposes,-33.9040250,151.2031080,890,29
+5504,Royal Far West School,Schools for Specific Purposes,-33.7985190,151.2884760,,
+5508,Beverley Park School,Schools for Specific Purposes,-34.0622080,150.8242190,967,59
+5513,St George Hospital School,Schools for Specific Purposes,-33.9667100,151.1339900,,
+5515,Stewart House School,Schools for Specific Purposes,-33.7734900,151.2913100,,
+5516,Centennial Park School,Schools for Specific Purposes,-33.9105640,151.2431840,1055,53
+5527,St George School,Schools for Specific Purposes,-33.9690550,151.1375320,1055,64
+5529,Broderick Gillawarna School,Schools for Specific Purposes,-33.9424930,151.0158970,1005,100
+5538,Arndell School,Schools for Specific Purposes,-33.8032230,151.1255350,1011,17
+5540,Bridge Road School,Schools for Specific Purposes,-33.8874450,151.1752540,977,37
+5543,Royal Prince Alfred Hospital School,Schools for Specific Purposes,-33.8893140,151.1802450,,
+5544,Royal North Shore Hospital School,Schools for Specific Purposes,-33.8206850,151.1907900,,
+5545,Sydney Childrens Hospital School,Schools for Specific Purposes,-33.9190530,151.2390670,,
+5546,Sutherland Hospital School,Schools for Specific Purposes,-34.0380340,151.1145970,,
+5548,Bankstown Hospital School,Schools for Specific Purposes,-33.9334460,151.0210690,,
+5551,Illawarra Hospital School,Schools for Specific Purposes,-34.4247930,150.8839350,,
+5556,Liverpool Hospital School,Schools for Specific Purposes,-33.9199120,150.9310840,,
+5559,Redbank School,Schools for Specific Purposes,-33.8008090,150.9876590,1001,46
+5562,Fowler Road School,Schools for Specific Purposes,-33.8414970,150.9755330,895,55
+5563,Passfield Park School,Schools for Specific Purposes,-34.0238620,150.8509070,1019,98
+5568,Wangee Park School,Schools for Specific Purposes,-33.9082480,151.0958810,1011,51
+5574,Casuarina School,Schools for Specific Purposes,-33.6775160,150.8663460,912,40
+5575,Cook School,Schools for Specific Purposes,-34.0417090,151.0525450,956,66
+5576,Highlands School,Schools for Specific Purposes,-34.4550420,150.4770570,860,37
+5578,Naremburn School,Schools for Specific Purposes,-33.8193720,151.2003430,1075,30
+5579,The Beach School,Schools for Specific Purposes,-33.7720110,151.2624880,1039,35
+5581,Karningul School,Schools for Specific Purposes,-33.8850100,151.0238040,919,20
+5583,Verona School,Schools for Specific Purposes,-33.8682350,150.9709000,889,89
+5606,Cairnsfoot School,Schools for Specific Purposes,-33.9545700,151.1521680,1036,99
+5609,Woniora Road School,Schools for Specific Purposes,-33.9710030,151.1031730,999,46
+5614,William Rose School,Schools for Specific Purposes,-33.7690950,150.9374930,1009,86
+5616,Minerva School,Schools for Specific Purposes,-34.0349650,151.0587390,1039,47
+5621,Kurrambee School,Schools for Specific Purposes,-33.7663550,150.7571180,946,104
+5630,Mainsbridge School,Schools for Specific Purposes,-33.9096400,150.9282330,949,125
+5631,Wairoa School,Schools for Specific Purposes,-33.8866320,151.2784960,1025,75
+5632,Lawrence Hargrave School,Schools for Specific Purposes,-33.9082150,150.9353550,862,59
+5633,Holroyd School,Schools for Specific Purposes,-33.8289060,150.9816640,983,189
+5637,Coreen School,Schools for Specific Purposes,-33.7731500,150.9110390,845,56
+5642,Halinda School,Schools for Specific Purposes,-33.7590200,150.8070650,955,114
+5643,Niland School,Schools for Specific Purposes,-33.7367910,150.8133570,801,34
+5644,Para Meadows School,Schools for Specific Purposes,-34.4111960,150.8886050,945,113
+5647,Bates Drive School,Schools for Specific Purposes,-34.0222430,151.0852700,1018,62
+5650,Palm Avenue School,Schools for Specific Purposes,-33.8025750,150.9851858,,
+5652,Caroline Chisholm School,Schools for Specific Purposes,-33.9361080,151.0252100,1004,104
+5654,Rivendell School,Schools for Specific Purposes,-33.8329480,151.0984500,1095,65
+5655,Clarke Road School,Schools for Specific Purposes,-33.7120720,151.0956470,1063,61
+5656,Arranounbai School,Schools for Specific Purposes,-33.7567840,151.2412910,1073,34
+5666,Peterborough School,Schools for Specific Purposes,-34.5559920,150.8549630,938,115
+5667,Wooglemai Environmental Education Centre,Environmental Education Centre,-34.1345670,150.4991620,,
+5670,Karonga School,Schools for Specific Purposes,-33.7708060,151.0606400,1030,89
+5675,Sir Eric Woodward Memorial School,Schools for Specific Purposes,-33.7195790,151.1797550,983,75
+5684,Tangara School,Schools for Specific Purposes,-34.4518690,150.4694240,971,48
+5688,The Hills School,Schools for Specific Purposes,-33.7797450,151.0039510,1046,112
+5690,Longneck Lagoon Environmental Education Centre,Environmental Education Centre,-33.5762190,150.8928060,,
+5691,Royal National Park Environmental Education Centre,Environmental Education Centre,-34.0628200,151.0576820,,
+5694,Brewongle Environmental Education Centre,Environmental Education Centre,-33.4816700,150.8915110,,
+5698,Havenlee School,Schools for Specific Purposes,-34.8552040,150.5763250,849,67
+5703,Carinya School,Schools for Specific Purposes,-33.9737660,151.0822220,975,55
+5712,Les Powell School,Schools for Specific Purposes,-33.9043400,150.9123700,956,76
+5713,Lucas Gardens School,Schools for Specific Purposes,-33.8684380,151.1136660,1057,78
+5714,Gibberagong Environmental Education Centre,Environmental Education Centre,-33.6593782,151.1586004,,
+5721,Mary Brooksbank School,Schools for Specific Purposes,-34.0978200,150.7927420,1000,123
+5735,Campbell House School,Schools for Specific Purposes,-33.9681960,150.8820090,890,60
+5737,Edgeware School,Schools for Specific Purposes,-33.9135820,151.1313420,851,31
+5741,Kamay Botany Bay Environmental Education Centre,Environmental Education Centre,-34.0037060,151.2211690,,
+5743,Illawarra Environmental Education Centre,Environmental Education Centre,-34.6106250,150.8547860,,
+5745,Observatory Hill Environmental Education Centre,Environmental Education Centre,-33.8608630,151.2048320,,
+5748,Ajuga School,Schools for Specific Purposes,-33.9695210,150.8780330,900,53
+5749,Budawang School,Schools for Specific Purposes,-35.3223010,150.4421820,909,44
+5751,The Childrens Hospital School,Schools for Specific Purposes,-33.8022430,150.9918340,,
+5752,Penrith Lakes Environmental Education Centre,Environmental Education Centre,-33.7285530,150.6865110,,
+5753,Lomandra School,Schools for Specific Purposes,-34.0617300,150.8243440,864,75
+5754,Plumpton House School,Schools for Specific Purposes,-33.7502900,150.8407320,827,30
+5759,Canterbury Vale School,Schools for Specific Purposes,-33.9156850,151.0745140,921,36
+5761,Penrith Valley School,Schools for Specific Purposes,-33.7665540,150.7587610,873,39
+5765,The Ponds School,Schools for Specific Purposes,-33.6980000,150.9116010,1038,120
+5766,Yandelora School,Schools for Specific Purposes,-34.0430621,150.7322440,1017,118
+5767,George Bass School,Schools for Specific Purposes,-33.8979453,150.9882370,979,102
+5768,Fernhill School,Schools for Specific Purposes,-33.7962862,150.6769558,956,129
+5771,South Creek School,Schools for Specific Purposes,-33.6779475,150.8756393,982,82
+7302,Carlingford Public School,Primary School,-33.7800940,151.0551530,1109,644
+7401,Arncliffe Public School,Primary School,-33.9405400,151.1475500,1028,373
+7403,Auburn Public School,Primary School,-33.8540000,151.0329530,983,486
+7404,Balmain Public School,Primary School,-33.8591660,151.1834170,1172,321
+7405,Bankstown Public School,Primary School,-33.9211220,151.0341680,965,736
+7406,Bexley Public School,Primary School,-33.9476870,151.1288610,1005,249
+7407,Bondi Public School,Primary School,-33.8926250,151.2647530,1139,464
+7408,Bourke Street Public School,Primary School,-33.8905340,151.2157370,1135,381
+7409,Chatswood Public School,Primary School,-33.7982420,151.1775900,1143,1083
+7411,Croydon Public School,Primary School,-33.8797930,151.1148870,1119,576
+7412,Croydon Park Public School,Primary School,-33.8946950,151.1083950,1077,325
+7413,Daceyville Public School,Primary School,-33.9295480,151.2279840,1029,126
+7414,Darlinghurst Public School,Primary School,-33.8785990,151.2234320,1156,210
+7416,Eastwood Public School,Primary School,-33.7927430,151.0784740,1108,701
+7418,Gardeners Road Public School,Primary School,-33.9206430,151.1980340,1058,393
+7419,Glebe Public School,Primary School,-33.8836850,151.1909700,982,193
+7423,Leichhardt Public School,Primary School,-33.8842700,151.1581400,1122,532
+7424,Liverpool Public School,Primary School,-33.9235720,150.9259240,960,562
+7427,Maroubra Junction Public School,Primary School,-33.9370271,151.2397289,1128,484
+7430,Mosman Public School,Primary School,-33.8280520,151.2411980,1157,458
+7431,Newtown Public School,Primary School,-33.8999910,151.1794050,1140,272
+7432,Paddington Public School,Primary School,-33.8876030,151.2301880,1155,147
+7435,Rozelle Public School,Primary School,-33.8625810,151.1697490,1162,507
+7436,Stanmore Public School,Primary School,-33.8955060,151.1652830,1138,560
+7442,Woollahra Public School,Primary School,-33.8863790,151.2411900,1193,667
+7444,Rosehill Public School,Primary School,-33.8242290,151.0183760,1067,550
+8104,Bowral High School,Secondary School,-34.4888160,150.4234320,956,564
+8107,Canterbury Boys High School,Secondary School,-33.9041780,151.1238840,1018,422
+8120,Hornsby Girls High School,Secondary School,-33.7066270,151.1010830,1209,720.3
+8121,Hurlstone Agricultural High School,Secondary School,-33.9703830,150.8936290,1147,933.6
+8132,North Sydney Boys High School,Secondary School,-33.8293360,151.2077340,1195,933
+8133,North Sydney Girls High School,Secondary School,-33.8302440,151.2034470,1203,911.3
+8135,Parramatta High School,Secondary School,-33.8178830,150.9960830,1132,1128
+8136,St George Girls High School,Secondary School,-33.9590730,151.1360350,1148,907.9
+8137,Sydney Boys High School,Secondary School,-33.8921650,151.2189040,1189,1201.6
+8138,Sydney Girls High School,Secondary School,-33.8941910,151.2203710,1193,929
+8141,Sydney Technical High School,Secondary School,-33.9630750,151.1143420,1136,905.6
+8143,Wollongong High School of the Performing Arts,Secondary School,-34.4064320,150.8891880,1075,1168.4
+8147,Conservatorium High School,Secondary School,-33.8634070,151.2140800,1194,153
+8151,Homebush Boys High School,Secondary School,-33.8660590,151.0771320,1043,891
+8152,Burwood Girls High School,Secondary School,-33.8753180,151.1130360,1086,1080.4
+8159,Willoughby Girls High School,Secondary School,-33.8031280,151.1999570,1152,1035.2
+8163,Penrith High School,Secondary School,-33.7567210,150.7065370,1186,927.8
+8169,Strathfield Girls High School,Secondary School,-33.8739010,151.0845710,1077,1061.3
+8171,Kiama High School,Secondary School,-34.6806600,150.8471970,1036,760.6
+8176,Liverpool Girls High School,Secondary School,-33.9179860,150.9314750,941,704
+8178,Richmond High School,Secondary School,-33.6005350,150.7467150,987,750
+8180,Campbelltown Performing Arts High School,Secondary School,-34.0601080,150.8229590,950,892.8
+8184,Punchbowl Boys High School,Secondary School,-33.9240270,151.0529540,923,472
+8186,Liverpool Boys High School,Secondary School,-33.9171570,150.9315400,925,548.9
+8187,East Hills Girls Technology High School,Secondary School,-33.9568660,150.9920160,1031,758.6
+8191,Corrimal High School,Secondary School,-34.3742430,150.9107100,940,568.8
+8201,Nowra High School,Secondary School,-34.8729660,150.6093610,944,777
+8204,Dapto High School,Secondary School,-34.4990540,150.7858680,968,987.4
+8205,Illawarra Sports High School,Secondary School,-34.4808490,150.8533310,937,925.8
+8206,East Hills Boys High School,Secondary School,-33.9572290,150.9941150,1013,843
+8207,Hunters Hill High School,Secondary School,-33.8326960,151.1485090,1104,789.4
+8208,Cheltenham Girls High School,Secondary School,-33.7562700,151.0740960,1142,1432.4
+8209,Cabramatta High School,Secondary School,-33.9014220,150.9289130,934,1622.4
+8211,Normanhurst Boys High School,Secondary School,-33.7214750,151.1014660,1207,752
+8213,Birrong Boys High School,Secondary School,-33.8940470,151.0250240,937,366
+8215,Picton High School,Secondary School,-34.1944670,150.6084180,950,1182
+8217,Camden High School,Secondary School,-34.0793994,150.6777325,976,911.6
+8221,Kingsgrove North High School,Secondary School,-33.9339800,151.0976280,1002,1020
+8222,Asquith High School,Secondary School,-33.6897160,151.1127500,1082,668.2
+8223,Bass High School,Secondary School,-33.8979410,150.9893790,927,871.2
+8224,Blacktown Girls High School,Secondary School,-33.7619760,150.9107920,1046,1079.1
+8225,Marsden High School,Secondary School,-33.8129810,151.0922370,1050,1295.1
+8227,Merrylands High School,Secondary School,-33.8408470,150.9695700,915,851.8
+8229,Northmead Creative and Performing Arts High School,Secondary School,-33.7880920,150.9996610,1069,1238.6
+8230,Port Hacking High School,Secondary School,-34.0323950,151.0972570,1050,950
+8231,Seven Hills High School,Secondary School,-33.7627050,150.9448700,969,480
+8232,Chatswood High School,Secondary School,-33.8000130,151.1753240,1137,2145.8
+8235,James Ruse Agricultural High School,Secondary School,-33.7806240,151.0432040,1222,856.9
+8236,Blakehurst High School,Secondary School,-33.9804060,151.1132400,1043,1013
+8240,Caringbah High School,Secondary School,-34.0349010,151.1203990,1172,900.4
+8243,Riverside Girls High School,Secondary School,-33.8400790,151.1414670,1114,660.1
+8244,Blacktown Boys High School,Secondary School,-33.7620570,150.9125430,1053,898
+8245,Hornsby High School,Secondary School,-33.6922760,151.1030160,1045,541.8
+8246,Heathcote High School,Secondary School,-34.0822950,151.0144100,1028,632.6
+8247,Kingsgrove High School,Secondary School,-33.9485190,151.1016530,986,672
+8249,Matraville Sports High School,Secondary School,-33.9647470,151.2445480,930,486.2
+8250,Sir Joseph Banks High School,Secondary School,-33.9396980,151.0209070,949,945
+8252,Strathfield South High School,Secondary School,-33.8853820,151.0712350,961,549
+8253,Auburn Girls High School,Secondary School,-33.8428800,151.0336810,966,853.3
+8254,Bankstown Girls High School,Secondary School,-33.9207540,151.0321380,964,551
+8255,Beverly Hills Girls High School,Secondary School,-33.9484610,151.0786270,1003,1003
+8260,Bonnyrigg High School,Secondary School,-33.8949820,150.8931670,962,1641.2
+8261,Cronulla High School,Secondary School,-34.0384390,151.1590560,1050,1205
+8262,Ingleburn High School,Secondary School,-34.0051210,150.8715200,957,781.8
+8263,J J Cahill Memorial High School,Secondary School,-33.9274350,151.2018350,987,298
+8265,Sefton High School,Secondary School,-33.8795380,151.0087990,1033,1121
+8268,Glenwood High School,Secondary School,-33.7330290,150.9374290,1090,1506.2
+8269,Chester Hill High School,Secondary School,-33.8740320,150.9954110,912,1056
+8271,Lucas Heights Community School,Central/Community School,-34.0357780,151.0048170,1038,795.4
+8273,Cecil Hills High School,Secondary School,-33.8957040,150.8520430,986,1340.4
+8276,Glenmore Park High School,Secondary School,-33.7910120,150.6725640,976,956
+8277,Wyndham College,Secondary School,-33.7260892,150.8795746,1003,375.5
+8284,"Georges River College, Oatley Senior Campus",Secondary School,-33.9770010,151.0813910,1022,739.6
+8286,Mount Annan High School,Secondary School,-34.0573710,150.7607390,980,876
+8288,Central Sydney Intensive English High School,Secondary School,-33.9000330,151.1930800,1037,142
+8290,John Edmondson High School,Secondary School,-33.9460000,150.8432260,982,1084
+8291,Rouse Hill High School,Secondary School,-33.6864000,150.9317000,1067,1313.6
+8320,Kogarah High School,Secondary School,-33.9611610,151.1342270,993,787
+8326,Mosman High School,Secondary School,-33.8296770,151.2434250,1126,1085.6
+8372,The Forest High School,Secondary School,-33.7565100,151.2444400,1062,767.8
+8373,Five Islands Secondary College,Secondary School,-34.4892740,150.9135410,983,271.6
+8377,Picnic Point High School,Secondary School,-33.9643440,151.0114570,1018,865
+8379,Pittwater High School,Secondary School,-33.6682590,151.3026640,1071,875.6
+8381,Bankstown Senior College,Secondary School,-33.9291210,151.0225690,847,544.4
+8382,Castle Hill High School,Secondary School,-33.7266350,150.9995340,1121,1842
+8383,Nepean Creative and Performing Arts High School,Secondary School,-33.7477450,150.6688820,994,802
+8384,Westfields Sports High School,Secondary School,-33.8669330,150.9204320,967,1537.8
+8385,Greystanes High School,Secondary School,-33.8124950,150.9403520,1003,1090
+8386,Gymea Technology High School,Secondary School,-34.0299850,151.0833800,1048,552.8
+8388,Moss Vale High School,Secondary School,-34.5514830,150.3852940,1015,789.8
+8393,Canley Vale High School,Secondary School,-33.8846440,150.9516580,954,1651
+8394,Miller High School,Secondary School,-33.9235890,150.8811390,878,816
+8395,Pendle Hill High School,Secondary School,-33.7938770,150.9621940,1001,692
+8396,Windsor High School,Secondary School,-33.6186530,150.8335540,923,640.6
+8397,Ashcroft High School,Secondary School,-33.9204140,150.8972720,877,701
+8398,Condell Park High School,Secondary School,-33.9235790,151.0017550,936,876
+8399,Doonside High School,Secondary School,-33.7547080,150.8741860,917,715
+8400,St Ives High School,Secondary School,-33.7401470,151.1670780,1125,1750.1
+8401,Lurnea High School,Secondary School,-33.9417430,150.8960430,902,694.6
+8403,Mitchell High School,Secondary School,-33.7847950,150.9159710,978,875
+8404,Endeavour Sports High School,Secondary School,-34.0300830,151.1172510,1040,1377.6
+8408,"Georges River College, Peakhurst Campus",Secondary School,-33.9668820,151.0560130,1008,758
+8410,Woonona High School,Secondary School,-34.3450370,150.9101020,1030,766.3
+8412,The Hills Sports High School,Secondary School,-33.7821840,150.9388340,967,913
+8415,Ryde Secondary College,Secondary School,-33.8133160,151.1191760,1102,1486.3
+8416,Ku-ring-gai High School,Secondary School,-33.6909730,151.1538090,1088,535.6
+8418,Warilla High School,Secondary School,-34.5638130,150.8579910,968,1019.8
+8420,Evans High School,Secondary School,-33.7865120,150.8897250,935,815
+8422,Killarney Heights High School,Secondary School,-33.7719250,151.2152150,1132,968.6
+8424,Holroyd High School,Secondary School,-33.8329060,150.9511370,919,547
+8432,Engadine High School,Secondary School,-34.0621410,151.0193410,1051,1062.6
+8433,Woolooware High School,Secondary School,-34.0398110,151.1455950,1063,788
+8435,Turramurra High School,Secondary School,-33.7573070,151.1147860,1118,985.8
+8436,Granville South Creative and Performing Arts High School,Secondary School,-33.8606260,150.9975980,855,733
+8437,Kirrawee High School,Secondary School,-34.0434800,151.0734750,1092,1185
+8438,Pennant Hills High School,Secondary School,-33.7336920,151.0610870,1109,1130.3
+8443,Colyton High School,Secondary School,-33.7776020,150.7973360,922,764.9
+8446,Springwood High School,Secondary School,-33.6850570,150.5506080,1027,565.2
+8447,Carlingford High School,Secondary School,-33.7654120,151.0507640,1111,1771.5
+8448,Bomaderry High School,Secondary School,-34.8440380,150.6027250,955,707
+8449,Figtree High School,Secondary School,-34.4383520,150.8551970,1013,879.6
+8454,Barrenjoey High School,Secondary School,-33.6311700,151.3339260,1081,859.5
+8456,Fairvale High School,Secondary School,-33.8736140,150.9294590,912,1320
+8457,Killara High School,Secondary School,-33.7565750,151.1741020,1147,1800.4
+8458,Kingswood High School,Secondary School,-33.7704160,150.7152630,955,1005
+8459,Chifley College Mount Druitt Campus,Secondary School,-33.7446570,150.8128840,864,648
+8460,James Busby High School,Secondary School,-33.9089640,150.8740390,902,544
+8463,Sylvania High School,Secondary School,-34.0173670,151.1035290,1039,750
+8464,Baulkham Hills High School,Secondary School,-33.7502270,150.9914990,1203,1222.3
+8473,Chifley College Senior Campus,Secondary School,-33.7693050,150.8298550,894,499
+8474,Lake Illawarra High School,Secondary School,-34.5418280,150.8504260,894,541.6
+8476,Casula High School,Secondary School,-33.9512300,150.8937000,957,1280
+8477,Kellyville High School,Secondary School,-33.7077770,150.9699210,1086,869
+8479,Davidson High School,Secondary School,-33.7446800,151.2054650,1089,789.4
+8480,Warrawong High School,Secondary School,-34.4801630,150.8751780,905,591
+8481,Galston High School,Secondary School,-33.6609310,151.0423480,1044,570
+8484,Sydney Secondary College Balmain Campus,Secondary School,-33.8585060,151.1700520,1112,854
+8485,Hoxton Park High School,Secondary School,-33.9200000,150.8616200,940,894.8
+8488,Chifley College Dunheved Campus,Secondary School,-33.7496460,150.7830930,870,586
+8489,Kanahooka High School,Secondary School,-34.4946520,150.8053620,912,579.4
+8493,Airds High School,Secondary School,-34.0868830,150.8271090,875,542
+8495,Ulladulla High School,Secondary School,-35.3582100,150.4702400,993,1150.2
+8496,Chifley College Shalvey Campus,Secondary School,-33.7308040,150.8057400,828,391
+8497,James Meehan High School,Secondary School,-33.9883510,150.8922870,884,394.6
+8498,Muirfield High School,Secondary School,-33.7646950,151.0222940,1082,835.8
+8499,Model Farms High School,Secondary School,-33.7694300,150.9713940,1073,1021
+8500,Girraween High School,Secondary School,-33.7998900,150.9445770,1199,781.7
+8501,Moorebank High School,Secondary School,-33.9257720,150.9586850,1022,992
+8504,Fort Street High School,Secondary School,-33.8901960,151.1529000,1176,916.4
+8506,Tempe High School,Secondary School,-33.9197500,151.1609400,1096,984.3
+8507,Sydney Secondary College Leichhardt Campus,Secondary School,-33.8794630,151.1590030,1104,784
+8511,Northern Beaches Secondary College Cromer Campus,Secondary School,-33.7377650,151.2844530,1056,1156
+8512,Narrabeen Sports High School,Secondary School,-33.7009410,151.2984010,1042,793.6
+8514,Plumpton High School,Secondary School,-33.7481260,150.8354980,966,1182
+8516,Cambridge Park High School,Secondary School,-33.7521640,150.7328920,916,633
+8521,Elderslie High School,Secondary School,-34.0526030,150.7152950,988,857
+8522,Blaxland High School,Secondary School,-33.7542470,150.6085900,1065,996.8
+8526,Colo High School,Secondary School,-33.5693590,150.7082040,1001,806.6
+8528,Chifley College Bidwill Campus,Secondary School,-33.7338540,150.8272710,849,720
+8530,Newtown High School of Performing Arts,Secondary School,-33.8995340,151.1783380,1127,1144.2
+8531,St Johns Park High School,Secondary School,-33.8730730,150.8920020,927,921.2
+8532,Leumeah High School,Secondary School,-34.0543390,150.8473700,972,691
+8535,Concord High School,Secondary School,-33.8640620,151.1092710,1068,1205
+8539,Sydney Secondary College Blackwattle Bay Campus,Secondary School,-33.8751420,151.1883570,1094,786.9
+8540,Marrickville High School,Secondary School,-33.9057810,151.1559950,1052,624.2
+8541,Keira High School,Secondary School,-34.4060000,150.8879000,984,723
+8542,Smiths Hill High School,Secondary School,-34.4188890,150.8956100,1186,735.4
+8545,South Sydney High School,Secondary School,-33.9441540,151.2343970,1037,793.8
+8550,Fairfield High School,Secondary School,-33.8652140,150.9586470,878,1123
+8551,Sarah Redfern High School,Secondary School,-34.0267820,150.8508800,967,652
+8552,Crestwood High School,Secondary School,-33.7436070,150.9756720,1103,1020.9
+8553,Macquarie Fields High School,Secondary School,-33.9967840,150.8849010,1081,1089
+8555,Rose Bay Secondary College,Secondary School,-33.8783470,151.2761210,1107,1125.1
+8556,Alexandria Park Community School,Central/Community School,-33.9011640,151.1965180,1052,1311.6
+8559,Jamison High School,Secondary School,-33.7753350,150.6981180,964,833.8
+8560,Prairiewood High School,Secondary School,-33.8594800,150.9017090,978,1283.9
+8561,Shoalhaven High School,Secondary School,-34.8972960,150.6100960,862,609.4
+8564,Holsworthy High School,Secondary School,-33.9555280,150.9523200,1000,693
+8565,Hawkesbury High School,Secondary School,-33.5595410,150.7980390,946,417.3
+8567,Northern Beaches Secondary College Manly Campus,Secondary School,-33.7623880,151.2813550,1217,764.9
+8568,Northern Beaches Secondary College Freshwater Senior Campus,Secondary School,-33.7675100,151.2799750,1098,646.3
+8569,Eagle Vale Sports High School,Secondary School,-34.0399420,150.8035430,932,662
+8570,Ambarvale High School,Secondary School,-34.0999840,150.8019380,925,807
+8571,St Clair High School,Secondary School,-33.7942170,150.7867940,956,716.8
+8573,Winmalee High School,Secondary School,-33.6760470,150.6151380,1040,698
+8575,Robert Townson High School,Secondary School,-34.0153300,150.8179950,963,741.8
+8580,Cranebrook High School,Secondary School,-33.7216620,150.7098120,916,871
+8582,Bossley Park High School,Secondary School,-33.8709580,150.8753790,961,1104.9
+8583,Menai High School,Secondary School,-34.0029040,151.0238510,1046,1062
+8584,Elizabeth Macarthur High School,Secondary School,-34.0570720,150.7400910,1014,1399.2
+8586,Albion Park High School,Secondary School,-34.5767020,150.7733590,964,899.8
+8587,Sydney Distance Education High School,Secondary School,-33.8710530,151.2209800,1032,560.8
+8588,NSW School of Languages,Secondary School,-33.8948070,151.1502850,,
+8589,Thomas Reddall High School,Secondary School,-34.0820290,150.8014880,908,488
+8590,Erskine Park High School,Secondary School,-33.8078990,150.8029620,962,834.2
+8592,Cherrybrook Technology High School,Secondary School,-33.7198520,151.0375830,1146,2097.4
+8593,Vincentia High School,Secondary School,-35.0776980,150.6628030,933,926.6
+8594,Quakers Hill High School,Secondary School,-33.7298130,150.8964500,1025,925
+8599,Bradfield College,Secondary School,-33.8204680,151.1884570,1108,292.1
+8600,Secondary College of Languages,Other School,-33.8137843,151.0086802,,
+8804,Belmore Boys High School,Secondary School,-33.9107960,151.0855750,953,614
+8806,Canterbury Girls High School,Secondary School,-33.9072640,151.1226310,1059,720
+8811,Granville Boys High School,Secondary School,-33.8346180,151.0088170,961,832.5
+8813,"Georges River College, Hurstville Campus",Secondary School,-33.9628260,151.1098080,1017,267
+8822,Macarthur Girls High School,Secondary School,-33.8130860,151.0124990,1071,996.6
+8831,Northern Beaches Secondary College Mackellar Girls Campus,Secondary School,-33.7821090,151.2724010,1115,1021
+8832,Ashfield Boys High School,Secondary School,-33.8895470,151.1292190,1074,751
+8833,Dulwich High School of Visual Arts and Design,Secondary School,-33.9040380,151.1448710,1092,803.6
+8851,Northern Beaches Secondary College Balgowlah Boys Campus,Secondary School,-33.7964050,151.2546070,1115,1099.4
+8852,The Jannali High School,Secondary School,-34.0216120,151.0619270,1051,925
+8854,Birrong Girls High School,Secondary School,-33.8894800,151.0257080,956,726
+8857,"Georges River College, Penshurst Campus",Secondary School,-33.9640710,151.0860100,1038,488
+8870,St Marys Senior High School,Secondary School,-33.7631190,150.7700240,1052,925.1
+8878,Bulli High School,Secondary School,-34.3372470,150.9211430,1058,978.6
+8884,Epping Boys High School,Secondary School,-33.7694530,151.0996450,1117,1491.4
+8888,Wiley Park Girls High School,Secondary School,-33.9243570,151.0665450,954,588
+8892,Arthur Phillip High School,Secondary School,-33.8157150,151.0074740,994,1636
+8905,Cumberland High School,Secondary School,-33.7852050,151.0368980,1060,1171.9
+8906,Oak Flats High School,Secondary School,-34.5597450,150.8340800,932,647.6
+8907,Riverstone High School,Secondary School,-33.6788830,150.8757440,979,861
+8908,Rooty Hill High School,Secondary School,-33.7708410,150.8381480,958,1108.8
+8910,Cammeraygal High School,Secondary School,-33.8321620,151.2030400,1135,905
+8911,The Ponds High School,Secondary School,-33.7033000,150.8976400,1118,2318
+8912,Aurora College,Secondary School,-33.7897000,151.1607000,,
+8913,Inner Sydney High School,Secondary School,-33.8893720,151.2060300,1104,1159.6
+8914,Richmond Agricultural Centre,Secondary School,-33.6140260,150.7535680,1098,11
+8916,Oran Park High School,Secondary School,-33.9989880,150.7363050,1002,1579
+8918,Wentworth Point High School,Secondary School,-33.8239900,151.0807400,1062,188
+8921,Melonba High School,Secondary School,-33.6973990,150.8027680,1073,704
+8926,Randwick High School,Secondary School,-33.9218320,151.2394400,1071,1460
+8927,Gledswood Hills High School,Secondary School,-34.0224940,150.7695970,1013,87
+8933,Bayside High School,Secondary School,-33.9673955,151.1374145,,
+8935,Box Hill High School,Secondary School,-33.6457000,150.8989680,,
