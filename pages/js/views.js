@@ -358,8 +358,7 @@ export function startScreen(overview, query) {
   return `<div class="start">
   <header>
     ${logo()}
-    <a href="report.html?address=59%20ENMORE%20ROAD%20NEWTOWN%202042"
-       style="font-size:14px;color:var(--color-ink-2);text-decoration:none">Sample report</a>
+    <a class="sample-link" href="report.html?address=59%20ENMORE%20ROAD%20NEWTOWN%202042">Sample report</a>
   </header>
 
   <main>
